@@ -1,0 +1,6284 @@
+{
+  "local.forwardobserver:abort": {
+    "file": "abort.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1631
+  },
+  "local.forwardobserver:abortB": {
+    "file": "abortB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1182
+  },
+  "local.forwardobserver:airAck": {
+    "file": "airAck.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2038
+  },
+  "local.forwardobserver:airAckB": {
+    "file": "airAckB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1406
+  },
+  "local.forwardobserver:airGrid": {
+    "file": "airGrid.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1547
+  },
+  "local.forwardobserver:airGridB": {
+    "file": "airGridB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2056
+  },
+  "local.forwardobserver:airIn": {
+    "file": "airIn.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1185
+  },
+  "local.forwardobserver:airInB": {
+    "file": "airInB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1747
+  },
+  "local.forwardobserver:airNo": {
+    "file": "airNo.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1746
+  },
+  "local.forwardobserver:airNoB": {
+    "file": "airNoB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2297
+  },
+  "local.forwardobserver:airRead": {
+    "file": "airRead.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2387
+  },
+  "local.forwardobserver:airReadB": {
+    "file": "airReadB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 3115
+  },
+  "local.forwardobserver:airStop": {
+    "file": "airStop.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1301
+  },
+  "local.forwardobserver:airStopB": {
+    "file": "airStopB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1464
+  },
+  "local.forwardobserver:cancel": {
+    "file": "cancel.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1269
+  },
+  "local.forwardobserver:check": {
+    "file": "check.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1218
+  },
+  "local.forwardobserver:checkB": {
+    "file": "checkB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1728
+  },
+  "local.forwardobserver:clear": {
+    "file": "clear.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1121
+  },
+  "local.forwardobserver:clearB": {
+    "file": "clearB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 982
+  },
+  "local.forwardobserver:contact": {
+    "file": "contact.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1179
+  },
+  "local.forwardobserver:contactB": {
+    "file": "contactB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1740
+  },
+  "local.forwardobserver:correct": {
+    "file": "correct.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1576
+  },
+  "local.forwardobserver:correctB": {
+    "file": "correctB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1469
+  },
+  "local.forwardobserver:dataIn": {
+    "file": "dataIn.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1761
+  },
+  "local.forwardobserver:dataInB": {
+    "file": "dataInB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1421
+  },
+  "local.forwardobserver:end": {
+    "file": "end.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1386
+  },
+  "local.forwardobserver:endB": {
+    "file": "endB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1958
+  },
+  "local.forwardobserver:fireOrder": {
+    "file": "fireOrder.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1280
+  },
+  "local.forwardobserver:fireOrderB": {
+    "file": "fireOrderB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1521
+  },
+  "local.forwardobserver:fireOut": {
+    "file": "fireOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1105
+  },
+  "local.forwardobserver:grid0": {
+    "file": "grid0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 581
+  },
+  "local.forwardobserver:grid00": {
+    "file": "grid00.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 933
+  },
+  "local.forwardobserver:grid01": {
+    "file": "grid01.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 780
+  },
+  "local.forwardobserver:grid02": {
+    "file": "grid02.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 850
+  },
+  "local.forwardobserver:grid03": {
+    "file": "grid03.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 883
+  },
+  "local.forwardobserver:grid04": {
+    "file": "grid04.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 877
+  },
+  "local.forwardobserver:grid05": {
+    "file": "grid05.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 921
+  },
+  "local.forwardobserver:grid06": {
+    "file": "grid06.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 904
+  },
+  "local.forwardobserver:grid07": {
+    "file": "grid07.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 949
+  },
+  "local.forwardobserver:grid08": {
+    "file": "grid08.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 796
+  },
+  "local.forwardobserver:grid09": {
+    "file": "grid09.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 890
+  },
+  "local.forwardobserver:grid1": {
+    "file": "grid1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 439
+  },
+  "local.forwardobserver:grid10": {
+    "file": "grid10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 816
+  },
+  "local.forwardobserver:grid11": {
+    "file": "grid11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 663
+  },
+  "local.forwardobserver:grid12": {
+    "file": "grid12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 687
+  },
+  "local.forwardobserver:grid13": {
+    "file": "grid13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 723
+  },
+  "local.forwardobserver:grid14": {
+    "file": "grid14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 729
+  },
+  "local.forwardobserver:grid15": {
+    "file": "grid15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 761
+  },
+  "local.forwardobserver:grid16": {
+    "file": "grid16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 753
+  },
+  "local.forwardobserver:grid17": {
+    "file": "grid17.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 821
+  },
+  "local.forwardobserver:grid18": {
+    "file": "grid18.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 651
+  },
+  "local.forwardobserver:grid19": {
+    "file": "grid19.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 747
+  },
+  "local.forwardobserver:grid2": {
+    "file": "grid2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 477
+  },
+  "local.forwardobserver:grid20": {
+    "file": "grid20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 776
+  },
+  "local.forwardobserver:grid21": {
+    "file": "grid21.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 625
+  },
+  "local.forwardobserver:grid22": {
+    "file": "grid22.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 651
+  },
+  "local.forwardobserver:grid23": {
+    "file": "grid23.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 697
+  },
+  "local.forwardobserver:grid24": {
+    "file": "grid24.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 682
+  },
+  "local.forwardobserver:grid25": {
+    "file": "grid25.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 731
+  },
+  "local.forwardobserver:grid26": {
+    "file": "grid26.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 733
+  },
+  "local.forwardobserver:grid27": {
+    "file": "grid27.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 783
+  },
+  "local.forwardobserver:grid28": {
+    "file": "grid28.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 626
+  },
+  "local.forwardobserver:grid29": {
+    "file": "grid29.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 697
+  },
+  "local.forwardobserver:grid3": {
+    "file": "grid3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 525
+  },
+  "local.forwardobserver:grid30": {
+    "file": "grid30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 842
+  },
+  "local.forwardobserver:grid31": {
+    "file": "grid31.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 730
+  },
+  "local.forwardobserver:grid32": {
+    "file": "grid32.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 740
+  },
+  "local.forwardobserver:grid33": {
+    "file": "grid33.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 792
+  },
+  "local.forwardobserver:grid34": {
+    "file": "grid34.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 751
+  },
+  "local.forwardobserver:grid35": {
+    "file": "grid35.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 776
+  },
+  "local.forwardobserver:grid36": {
+    "file": "grid36.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 773
+  },
+  "local.forwardobserver:grid37": {
+    "file": "grid37.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 844
+  },
+  "local.forwardobserver:grid38": {
+    "file": "grid38.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 702
+  },
+  "local.forwardobserver:grid39": {
+    "file": "grid39.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 778
+  },
+  "local.forwardobserver:grid4": {
+    "file": "grid4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 528
+  },
+  "local.forwardobserver:grid40": {
+    "file": "grid40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 864
+  },
+  "local.forwardobserver:grid41": {
+    "file": "grid41.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 718
+  },
+  "local.forwardobserver:grid42": {
+    "file": "grid42.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 720
+  },
+  "local.forwardobserver:grid43": {
+    "file": "grid43.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 787
+  },
+  "local.forwardobserver:grid44": {
+    "file": "grid44.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 750
+  },
+  "local.forwardobserver:grid45": {
+    "file": "grid45.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 807
+  },
+  "local.forwardobserver:grid46": {
+    "file": "grid46.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 791
+  },
+  "local.forwardobserver:grid47": {
+    "file": "grid47.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 852
+  },
+  "local.forwardobserver:grid48": {
+    "file": "grid48.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 741
+  },
+  "local.forwardobserver:grid49": {
+    "file": "grid49.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 827
+  },
+  "local.forwardobserver:grid5": {
+    "file": "grid5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 564
+  },
+  "local.forwardobserver:grid50": {
+    "file": "grid50.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 862
+  },
+  "local.forwardobserver:grid51": {
+    "file": "grid51.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 730
+  },
+  "local.forwardobserver:grid52": {
+    "file": "grid52.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 754
+  },
+  "local.forwardobserver:grid53": {
+    "file": "grid53.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 782
+  },
+  "local.forwardobserver:grid54": {
+    "file": "grid54.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 771
+  },
+  "local.forwardobserver:grid55": {
+    "file": "grid55.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 823
+  },
+  "local.forwardobserver:grid56": {
+    "file": "grid56.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 772
+  },
+  "local.forwardobserver:grid57": {
+    "file": "grid57.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 848
+  },
+  "local.forwardobserver:grid58": {
+    "file": "grid58.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 727
+  },
+  "local.forwardobserver:grid59": {
+    "file": "grid59.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 832
+  },
+  "local.forwardobserver:grid6": {
+    "file": "grid6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 503
+  },
+  "local.forwardobserver:grid60": {
+    "file": "grid60.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 889
+  },
+  "local.forwardobserver:grid61": {
+    "file": "grid61.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 743
+  },
+  "local.forwardobserver:grid62": {
+    "file": "grid62.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 737
+  },
+  "local.forwardobserver:grid63": {
+    "file": "grid63.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 777
+  },
+  "local.forwardobserver:grid64": {
+    "file": "grid64.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 737
+  },
+  "local.forwardobserver:grid65": {
+    "file": "grid65.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 789
+  },
+  "local.forwardobserver:grid66": {
+    "file": "grid66.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 789
+  },
+  "local.forwardobserver:grid67": {
+    "file": "grid67.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 840
+  },
+  "local.forwardobserver:grid68": {
+    "file": "grid68.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 725
+  },
+  "local.forwardobserver:grid69": {
+    "file": "grid69.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 828
+  },
+  "local.forwardobserver:grid7": {
+    "file": "grid7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 573
+  },
+  "local.forwardobserver:grid70": {
+    "file": "grid70.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 923
+  },
+  "local.forwardobserver:grid71": {
+    "file": "grid71.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 767
+  },
+  "local.forwardobserver:grid72": {
+    "file": "grid72.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 791
+  },
+  "local.forwardobserver:grid73": {
+    "file": "grid73.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 870
+  },
+  "local.forwardobserver:grid74": {
+    "file": "grid74.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 867
+  },
+  "local.forwardobserver:grid75": {
+    "file": "grid75.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 889
+  },
+  "local.forwardobserver:grid76": {
+    "file": "grid76.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 859
+  },
+  "local.forwardobserver:grid77": {
+    "file": "grid77.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 908
+  },
+  "local.forwardobserver:grid78": {
+    "file": "grid78.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 752
+  },
+  "local.forwardobserver:grid79": {
+    "file": "grid79.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 867
+  },
+  "local.forwardobserver:grid8": {
+    "file": "grid8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 481
+  },
+  "local.forwardobserver:grid80": {
+    "file": "grid80.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 771
+  },
+  "local.forwardobserver:grid81": {
+    "file": "grid81.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 641
+  },
+  "local.forwardobserver:grid82": {
+    "file": "grid82.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 666
+  },
+  "local.forwardobserver:grid83": {
+    "file": "grid83.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 711
+  },
+  "local.forwardobserver:grid84": {
+    "file": "grid84.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 712
+  },
+  "local.forwardobserver:grid85": {
+    "file": "grid85.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 712
+  },
+  "local.forwardobserver:grid86": {
+    "file": "grid86.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 717
+  },
+  "local.forwardobserver:grid87": {
+    "file": "grid87.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 769
+  },
+  "local.forwardobserver:grid88": {
+    "file": "grid88.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 614
+  },
+  "local.forwardobserver:grid89": {
+    "file": "grid89.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 730
+  },
+  "local.forwardobserver:grid9": {
+    "file": "grid9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 532
+  },
+  "local.forwardobserver:grid90": {
+    "file": "grid90.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 886
+  },
+  "local.forwardobserver:grid91": {
+    "file": "grid91.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 784
+  },
+  "local.forwardobserver:grid92": {
+    "file": "grid92.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 773
+  },
+  "local.forwardobserver:grid93": {
+    "file": "grid93.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 854
+  },
+  "local.forwardobserver:grid94": {
+    "file": "grid94.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 811
+  },
+  "local.forwardobserver:grid95": {
+    "file": "grid95.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 860
+  },
+  "local.forwardobserver:grid96": {
+    "file": "grid96.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 854
+  },
+  "local.forwardobserver:grid97": {
+    "file": "grid97.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 904
+  },
+  "local.forwardobserver:grid98": {
+    "file": "grid98.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 800
+  },
+  "local.forwardobserver:grid99": {
+    "file": "grid99.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 838
+  },
+  "local.forwardobserver:gridMinus": {
+    "file": "gridMinus.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 633
+  },
+  "local.forwardobserver:hot": {
+    "file": "hot.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 788
+  },
+  "local.forwardobserver:hotB": {
+    "file": "hotB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1026
+  },
+  "local.forwardobserver:off": {
+    "file": "off.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1288
+  },
+  "local.forwardobserver:offB": {
+    "file": "offB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2019
+  },
+  "local.forwardobserver:orbAck": {
+    "file": "orbAck.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2328
+  },
+  "local.forwardobserver:orbAckB": {
+    "file": "orbAckB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1774
+  },
+  "local.forwardobserver:orbGridCall": {
+    "file": "orbGridCall.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2229
+  },
+  "local.forwardobserver:orbGridCallB": {
+    "file": "orbGridCallB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2446
+  },
+  "local.forwardobserver:orbNo": {
+    "file": "orbNo.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1998
+  },
+  "local.forwardobserver:orbNoB": {
+    "file": "orbNoB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2817
+  },
+  "local.forwardobserver:orbRead": {
+    "file": "orbRead.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 822
+  },
+  "local.forwardobserver:orbReadB": {
+    "file": "orbReadB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1112
+  },
+  "local.forwardobserver:orbStop": {
+    "file": "orbStop.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1118
+  },
+  "local.forwardobserver:orbStopB": {
+    "file": "orbStopB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1255
+  },
+  "local.forwardobserver:pilot0": {
+    "file": "pilot0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 336
+  },
+  "local.forwardobserver:pilot1": {
+    "file": "pilot1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 246
+  },
+  "local.forwardobserver:pilot2": {
+    "file": "pilot2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 230
+  },
+  "local.forwardobserver:pilot3": {
+    "file": "pilot3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 250
+  },
+  "local.forwardobserver:pilot4": {
+    "file": "pilot4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 290
+  },
+  "local.forwardobserver:pilot5": {
+    "file": "pilot5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 301
+  },
+  "local.forwardobserver:pilot6": {
+    "file": "pilot6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 295
+  },
+  "local.forwardobserver:pilot7": {
+    "file": "pilot7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 343
+  },
+  "local.forwardobserver:pilot8": {
+    "file": "pilot8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 197
+  },
+  "local.forwardobserver:pilot9": {
+    "file": "pilot9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 339
+  },
+  "local.forwardobserver:pilotCount0": {
+    "file": "pilotCount0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 524
+  },
+  "local.forwardobserver:pilotCount1": {
+    "file": "pilotCount1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 404
+  },
+  "local.forwardobserver:pilotCount10": {
+    "file": "pilotCount10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 434
+  },
+  "local.forwardobserver:pilotCount11": {
+    "file": "pilotCount11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 537
+  },
+  "local.forwardobserver:pilotCount12": {
+    "file": "pilotCount12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 494
+  },
+  "local.forwardobserver:pilotCount13": {
+    "file": "pilotCount13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 560
+  },
+  "local.forwardobserver:pilotCount14": {
+    "file": "pilotCount14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 601
+  },
+  "local.forwardobserver:pilotCount15": {
+    "file": "pilotCount15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 583
+  },
+  "local.forwardobserver:pilotCount16": {
+    "file": "pilotCount16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 597
+  },
+  "local.forwardobserver:pilotCount17": {
+    "file": "pilotCount17.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 674
+  },
+  "local.forwardobserver:pilotCount18": {
+    "file": "pilotCount18.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 543
+  },
+  "local.forwardobserver:pilotCount19": {
+    "file": "pilotCount19.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 608
+  },
+  "local.forwardobserver:pilotCount2": {
+    "file": "pilotCount2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 397
+  },
+  "local.forwardobserver:pilotCount20": {
+    "file": "pilotCount20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 557
+  },
+  "local.forwardobserver:pilotCount3": {
+    "file": "pilotCount3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 467
+  },
+  "local.forwardobserver:pilotCount30": {
+    "file": "pilotCount30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 485
+  },
+  "local.forwardobserver:pilotCount4": {
+    "file": "pilotCount4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 457
+  },
+  "local.forwardobserver:pilotCount40": {
+    "file": "pilotCount40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 542
+  },
+  "local.forwardobserver:pilotCount5": {
+    "file": "pilotCount5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 464
+  },
+  "local.forwardobserver:pilotCount50": {
+    "file": "pilotCount50.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 543
+  },
+  "local.forwardobserver:pilotCount6": {
+    "file": "pilotCount6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 481
+  },
+  "local.forwardobserver:pilotCount60": {
+    "file": "pilotCount60.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 587
+  },
+  "local.forwardobserver:pilotCount7": {
+    "file": "pilotCount7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 487
+  },
+  "local.forwardobserver:pilotCount70": {
+    "file": "pilotCount70.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 615
+  },
+  "local.forwardobserver:pilotCount8": {
+    "file": "pilotCount8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 433
+  },
+  "local.forwardobserver:pilotCount80": {
+    "file": "pilotCount80.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 493
+  },
+  "local.forwardobserver:pilotCount9": {
+    "file": "pilotCount9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 470
+  },
+  "local.forwardobserver:pilotCount90": {
+    "file": "pilotCount90.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 580
+  },
+  "local.forwardobserver:pilotCountHundred": {
+    "file": "pilotCountHundred.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 543
+  },
+  "local.forwardobserver:pilotCountThousand": {
+    "file": "pilotCountThousand.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 577
+  },
+  "local.forwardobserver:pilotElevation": {
+    "file": "pilotElevation.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 555
+  },
+  "local.forwardobserver:pilotGrid": {
+    "file": "pilotGrid.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 260
+  },
+  "local.forwardobserver:pilotLoadBomb": {
+    "file": "pilotLoadBomb.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 764
+  },
+  "local.forwardobserver:pilotLoadBombBay": {
+    "file": "pilotLoadBombBay.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 730
+  },
+  "local.forwardobserver:pilotLoadBombs": {
+    "file": "pilotLoadBombs.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 820
+  },
+  "local.forwardobserver:pilotLoadCannon40": {
+    "file": "pilotLoadCannon40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1875
+  },
+  "local.forwardobserver:pilotLoadChin": {
+    "file": "pilotLoadChin.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 994
+  },
+  "local.forwardobserver:pilotLoadCluster": {
+    "file": "pilotLoadCluster.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1069
+  },
+  "local.forwardobserver:pilotLoadClusters": {
+    "file": "pilotLoadClusters.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1142
+  },
+  "local.forwardobserver:pilotLoadDoor": {
+    "file": "pilotLoadDoor.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 764
+  },
+  "local.forwardobserver:pilotLoadDoorLight": {
+    "file": "pilotLoadDoorLight.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1486
+  },
+  "local.forwardobserver:pilotLoadDry": {
+    "file": "pilotLoadDry.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1187
+  },
+  "local.forwardobserver:pilotLoadGatling": {
+    "file": "pilotLoadGatling.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1062
+  },
+  "local.forwardobserver:pilotLoadGun": {
+    "file": "pilotLoadGun.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 551
+  },
+  "local.forwardobserver:pilotLoadLauncher": {
+    "file": "pilotLoadLauncher.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1096
+  },
+  "local.forwardobserver:pilotLoadPods": {
+    "file": "pilotLoadPods.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 874
+  },
+  "local.forwardobserver:pilotLoadRocket": {
+    "file": "pilotLoadRocket.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 828
+  },
+  "local.forwardobserver:pilotLoadRockets": {
+    "file": "pilotLoadRockets.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 892
+  },
+  "local.forwardobserver:pilotLoadRotary": {
+    "file": "pilotLoadRotary.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 992
+  },
+  "local.forwardobserver:pilotLoadRotary20": {
+    "file": "pilotLoadRotary20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1629
+  },
+  "local.forwardobserver:pilotLoadRound": {
+    "file": "pilotLoadRound.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1042
+  },
+  "local.forwardobserver:pilotLoadRounds": {
+    "file": "pilotLoadRounds.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1056
+  },
+  "local.forwardobserver:pilotLoadTwin": {
+    "file": "pilotLoadTwin.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1416
+  },
+  "local.forwardobserver:pilotLoadTwin30": {
+    "file": "pilotLoadTwin30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1773
+  },
+  "local.forwardobserver:pilotMinus": {
+    "file": "pilotMinus.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 413
+  },
+  "local.forwardobserver:pilotSpent1": {
+    "file": "pilotSpent1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1120
+  },
+  "local.forwardobserver:pilotSpent10": {
+    "file": "pilotSpent10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1139
+  },
+  "local.forwardobserver:pilotSpent11": {
+    "file": "pilotSpent11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1311
+  },
+  "local.forwardobserver:pilotSpent12": {
+    "file": "pilotSpent12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1215
+  },
+  "local.forwardobserver:pilotSpent13": {
+    "file": "pilotSpent13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1281
+  },
+  "local.forwardobserver:pilotSpent14": {
+    "file": "pilotSpent14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1336
+  },
+  "local.forwardobserver:pilotSpent15": {
+    "file": "pilotSpent15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1297
+  },
+  "local.forwardobserver:pilotSpent16": {
+    "file": "pilotSpent16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1394
+  },
+  "local.forwardobserver:pilotSpent17": {
+    "file": "pilotSpent17.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1441
+  },
+  "local.forwardobserver:pilotSpent18": {
+    "file": "pilotSpent18.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1273
+  },
+  "local.forwardobserver:pilotSpent19": {
+    "file": "pilotSpent19.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1356
+  },
+  "local.forwardobserver:pilotSpent2": {
+    "file": "pilotSpent2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1110
+  },
+  "local.forwardobserver:pilotSpent20": {
+    "file": "pilotSpent20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1257
+  },
+  "local.forwardobserver:pilotSpent21": {
+    "file": "pilotSpent21.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1437
+  },
+  "local.forwardobserver:pilotSpent22": {
+    "file": "pilotSpent22.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1420
+  },
+  "local.forwardobserver:pilotSpent23": {
+    "file": "pilotSpent23.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1426
+  },
+  "local.forwardobserver:pilotSpent24": {
+    "file": "pilotSpent24.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1454
+  },
+  "local.forwardobserver:pilotSpent25": {
+    "file": "pilotSpent25.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1460
+  },
+  "local.forwardobserver:pilotSpent26": {
+    "file": "pilotSpent26.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1510
+  },
+  "local.forwardobserver:pilotSpent27": {
+    "file": "pilotSpent27.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1539
+  },
+  "local.forwardobserver:pilotSpent28": {
+    "file": "pilotSpent28.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1414
+  },
+  "local.forwardobserver:pilotSpent29": {
+    "file": "pilotSpent29.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1459
+  },
+  "local.forwardobserver:pilotSpent3": {
+    "file": "pilotSpent3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1110
+  },
+  "local.forwardobserver:pilotSpent30": {
+    "file": "pilotSpent30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1172
+  },
+  "local.forwardobserver:pilotSpent31": {
+    "file": "pilotSpent31.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1358
+  },
+  "local.forwardobserver:pilotSpent32": {
+    "file": "pilotSpent32.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1387
+  },
+  "local.forwardobserver:pilotSpent33": {
+    "file": "pilotSpent33.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1350
+  },
+  "local.forwardobserver:pilotSpent34": {
+    "file": "pilotSpent34.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1407
+  },
+  "local.forwardobserver:pilotSpent35": {
+    "file": "pilotSpent35.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1398
+  },
+  "local.forwardobserver:pilotSpent36": {
+    "file": "pilotSpent36.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1440
+  },
+  "local.forwardobserver:pilotSpent37": {
+    "file": "pilotSpent37.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1475
+  },
+  "local.forwardobserver:pilotSpent38": {
+    "file": "pilotSpent38.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1329
+  },
+  "local.forwardobserver:pilotSpent39": {
+    "file": "pilotSpent39.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1463
+  },
+  "local.forwardobserver:pilotSpent4": {
+    "file": "pilotSpent4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1119
+  },
+  "local.forwardobserver:pilotSpent40": {
+    "file": "pilotSpent40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1217
+  },
+  "local.forwardobserver:pilotSpent41": {
+    "file": "pilotSpent41.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1441
+  },
+  "local.forwardobserver:pilotSpent42": {
+    "file": "pilotSpent42.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1425
+  },
+  "local.forwardobserver:pilotSpent43": {
+    "file": "pilotSpent43.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1447
+  },
+  "local.forwardobserver:pilotSpent44": {
+    "file": "pilotSpent44.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1409
+  },
+  "local.forwardobserver:pilotSpent45": {
+    "file": "pilotSpent45.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1453
+  },
+  "local.forwardobserver:pilotSpent46": {
+    "file": "pilotSpent46.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1458
+  },
+  "local.forwardobserver:pilotSpent47": {
+    "file": "pilotSpent47.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1509
+  },
+  "local.forwardobserver:pilotSpent48": {
+    "file": "pilotSpent48.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1372
+  },
+  "local.forwardobserver:pilotSpent49": {
+    "file": "pilotSpent49.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1437
+  },
+  "local.forwardobserver:pilotSpent5": {
+    "file": "pilotSpent5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1165
+  },
+  "local.forwardobserver:pilotSpent50": {
+    "file": "pilotSpent50.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1206
+  },
+  "local.forwardobserver:pilotSpent51": {
+    "file": "pilotSpent51.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1406
+  },
+  "local.forwardobserver:pilotSpent52": {
+    "file": "pilotSpent52.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1389
+  },
+  "local.forwardobserver:pilotSpent53": {
+    "file": "pilotSpent53.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1435
+  },
+  "local.forwardobserver:pilotSpent54": {
+    "file": "pilotSpent54.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1462
+  },
+  "local.forwardobserver:pilotSpent55": {
+    "file": "pilotSpent55.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1448
+  },
+  "local.forwardobserver:pilotSpent56": {
+    "file": "pilotSpent56.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1434
+  },
+  "local.forwardobserver:pilotSpent57": {
+    "file": "pilotSpent57.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1479
+  },
+  "local.forwardobserver:pilotSpent58": {
+    "file": "pilotSpent58.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1341
+  },
+  "local.forwardobserver:pilotSpent59": {
+    "file": "pilotSpent59.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1450
+  },
+  "local.forwardobserver:pilotSpent6": {
+    "file": "pilotSpent6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1228
+  },
+  "local.forwardobserver:pilotSpent60": {
+    "file": "pilotSpent60.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1310
+  },
+  "local.forwardobserver:pilotSpent61": {
+    "file": "pilotSpent61.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1469
+  },
+  "local.forwardobserver:pilotSpent62": {
+    "file": "pilotSpent62.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1471
+  },
+  "local.forwardobserver:pilotSpent63": {
+    "file": "pilotSpent63.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1523
+  },
+  "local.forwardobserver:pilotSpent64": {
+    "file": "pilotSpent64.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1551
+  },
+  "local.forwardobserver:pilotSpent65": {
+    "file": "pilotSpent65.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1537
+  },
+  "local.forwardobserver:pilotSpent66": {
+    "file": "pilotSpent66.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1585
+  },
+  "local.forwardobserver:pilotSpent67": {
+    "file": "pilotSpent67.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1572
+  },
+  "local.forwardobserver:pilotSpent68": {
+    "file": "pilotSpent68.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1399
+  },
+  "local.forwardobserver:pilotSpent69": {
+    "file": "pilotSpent69.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1518
+  },
+  "local.forwardobserver:pilotSpent7": {
+    "file": "pilotSpent7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1277
+  },
+  "local.forwardobserver:pilotSpent70": {
+    "file": "pilotSpent70.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1334
+  },
+  "local.forwardobserver:pilotSpent71": {
+    "file": "pilotSpent71.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1491
+  },
+  "local.forwardobserver:pilotSpent72": {
+    "file": "pilotSpent72.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1518
+  },
+  "local.forwardobserver:pilotSpent73": {
+    "file": "pilotSpent73.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1547
+  },
+  "local.forwardobserver:pilotSpent74": {
+    "file": "pilotSpent74.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1564
+  },
+  "local.forwardobserver:pilotSpent75": {
+    "file": "pilotSpent75.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1558
+  },
+  "local.forwardobserver:pilotSpent76": {
+    "file": "pilotSpent76.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1606
+  },
+  "local.forwardobserver:pilotSpent77": {
+    "file": "pilotSpent77.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1690
+  },
+  "local.forwardobserver:pilotSpent78": {
+    "file": "pilotSpent78.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1461
+  },
+  "local.forwardobserver:pilotSpent79": {
+    "file": "pilotSpent79.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1563
+  },
+  "local.forwardobserver:pilotSpent8": {
+    "file": "pilotSpent8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1164
+  },
+  "local.forwardobserver:pilotSpent80": {
+    "file": "pilotSpent80.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1262
+  },
+  "local.forwardobserver:pilotSpent81": {
+    "file": "pilotSpent81.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1376
+  },
+  "local.forwardobserver:pilotSpent82": {
+    "file": "pilotSpent82.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1367
+  },
+  "local.forwardobserver:pilotSpent83": {
+    "file": "pilotSpent83.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1392
+  },
+  "local.forwardobserver:pilotSpent84": {
+    "file": "pilotSpent84.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1437
+  },
+  "local.forwardobserver:pilotSpent85": {
+    "file": "pilotSpent85.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1442
+  },
+  "local.forwardobserver:pilotSpent86": {
+    "file": "pilotSpent86.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1470
+  },
+  "local.forwardobserver:pilotSpent87": {
+    "file": "pilotSpent87.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1497
+  },
+  "local.forwardobserver:pilotSpent88": {
+    "file": "pilotSpent88.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1310
+  },
+  "local.forwardobserver:pilotSpent89": {
+    "file": "pilotSpent89.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1439
+  },
+  "local.forwardobserver:pilotSpent9": {
+    "file": "pilotSpent9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1236
+  },
+  "local.forwardobserver:pilotSpent90": {
+    "file": "pilotSpent90.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1324
+  },
+  "local.forwardobserver:pilotSpent91": {
+    "file": "pilotSpent91.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1476
+  },
+  "local.forwardobserver:pilotSpent92": {
+    "file": "pilotSpent92.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1429
+  },
+  "local.forwardobserver:pilotSpent93": {
+    "file": "pilotSpent93.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1448
+  },
+  "local.forwardobserver:pilotSpent94": {
+    "file": "pilotSpent94.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1476
+  },
+  "local.forwardobserver:pilotSpent95": {
+    "file": "pilotSpent95.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1524
+  },
+  "local.forwardobserver:pilotSpent96": {
+    "file": "pilotSpent96.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1532
+  },
+  "local.forwardobserver:pilotSpent97": {
+    "file": "pilotSpent97.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1538
+  },
+  "local.forwardobserver:pilotSpent98": {
+    "file": "pilotSpent98.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1395
+  },
+  "local.forwardobserver:pilotSpent99": {
+    "file": "pilotSpent99.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1497
+  },
+  "local.forwardobserver:ship0": {
+    "file": "ship0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 436
+  },
+  "local.forwardobserver:ship1": {
+    "file": "ship1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 343
+  },
+  "local.forwardobserver:ship2": {
+    "file": "ship2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 290
+  },
+  "local.forwardobserver:ship3": {
+    "file": "ship3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 356
+  },
+  "local.forwardobserver:ship4": {
+    "file": "ship4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 329
+  },
+  "local.forwardobserver:ship5": {
+    "file": "ship5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 350
+  },
+  "local.forwardobserver:ship6": {
+    "file": "ship6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 325
+  },
+  "local.forwardobserver:ship7": {
+    "file": "ship7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 394
+  },
+  "local.forwardobserver:ship8": {
+    "file": "ship8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 228
+  },
+  "local.forwardobserver:ship9": {
+    "file": "ship9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 423
+  },
+  "local.forwardobserver:shipCount0": {
+    "file": "shipCount0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 592
+  },
+  "local.forwardobserver:shipCount1": {
+    "file": "shipCount1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 489
+  },
+  "local.forwardobserver:shipCount10": {
+    "file": "shipCount10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 520
+  },
+  "local.forwardobserver:shipCount11": {
+    "file": "shipCount11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 643
+  },
+  "local.forwardobserver:shipCount12": {
+    "file": "shipCount12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 583
+  },
+  "local.forwardobserver:shipCount13": {
+    "file": "shipCount13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 706
+  },
+  "local.forwardobserver:shipCount14": {
+    "file": "shipCount14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 696
+  },
+  "local.forwardobserver:shipCount15": {
+    "file": "shipCount15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 692
+  },
+  "local.forwardobserver:shipCount16": {
+    "file": "shipCount16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 718
+  },
+  "local.forwardobserver:shipCount17": {
+    "file": "shipCount17.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 844
+  },
+  "local.forwardobserver:shipCount18": {
+    "file": "shipCount18.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 632
+  },
+  "local.forwardobserver:shipCount19": {
+    "file": "shipCount19.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 719
+  },
+  "local.forwardobserver:shipCount2": {
+    "file": "shipCount2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 528
+  },
+  "local.forwardobserver:shipCount20": {
+    "file": "shipCount20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 649
+  },
+  "local.forwardobserver:shipCount3": {
+    "file": "shipCount3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 575
+  },
+  "local.forwardobserver:shipCount30": {
+    "file": "shipCount30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 617
+  },
+  "local.forwardobserver:shipCount4": {
+    "file": "shipCount4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 547
+  },
+  "local.forwardobserver:shipCount40": {
+    "file": "shipCount40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 617
+  },
+  "local.forwardobserver:shipCount5": {
+    "file": "shipCount5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 562
+  },
+  "local.forwardobserver:shipCount50": {
+    "file": "shipCount50.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 617
+  },
+  "local.forwardobserver:shipCount6": {
+    "file": "shipCount6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 471
+  },
+  "local.forwardobserver:shipCount60": {
+    "file": "shipCount60.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 654
+  },
+  "local.forwardobserver:shipCount7": {
+    "file": "shipCount7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 572
+  },
+  "local.forwardobserver:shipCount70": {
+    "file": "shipCount70.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 707
+  },
+  "local.forwardobserver:shipCount8": {
+    "file": "shipCount8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 485
+  },
+  "local.forwardobserver:shipCount80": {
+    "file": "shipCount80.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 580
+  },
+  "local.forwardobserver:shipCount9": {
+    "file": "shipCount9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 555
+  },
+  "local.forwardobserver:shipCount90": {
+    "file": "shipCount90.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 646
+  },
+  "local.forwardobserver:shipCountHundred": {
+    "file": "shipCountHundred.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 642
+  },
+  "local.forwardobserver:shipCountThousand": {
+    "file": "shipCountThousand.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 686
+  },
+  "local.forwardobserver:shipElevation": {
+    "file": "shipElevation.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 750
+  },
+  "local.forwardobserver:shipGrid": {
+    "file": "shipGrid.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 350
+  },
+  "local.forwardobserver:shipLoadArty": {
+    "file": "shipLoadArty.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1249
+  },
+  "local.forwardobserver:shipLoadBarrage": {
+    "file": "shipLoadBarrage.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1847
+  },
+  "local.forwardobserver:shipLoadBattery": {
+    "file": "shipLoadBattery.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1008
+  },
+  "local.forwardobserver:shipLoadColossal": {
+    "file": "shipLoadColossal.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1098
+  },
+  "local.forwardobserver:shipLoadColossals": {
+    "file": "shipLoadColossals.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1194
+  },
+  "local.forwardobserver:shipLoadControl": {
+    "file": "shipLoadControl.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1477
+  },
+  "local.forwardobserver:shipLoadFlare": {
+    "file": "shipLoadFlare.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1165
+  },
+  "local.forwardobserver:shipLoadFlares": {
+    "file": "shipLoadFlares.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1092
+  },
+  "local.forwardobserver:shipLoadHeavies": {
+    "file": "shipLoadHeavies.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1031
+  },
+  "local.forwardobserver:shipLoadHeavy": {
+    "file": "shipLoadHeavy.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 969
+  },
+  "local.forwardobserver:shipLoadHigh": {
+    "file": "shipLoadHigh.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1363
+  },
+  "local.forwardobserver:shipLoadHighs": {
+    "file": "shipLoadHighs.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1442
+  },
+  "local.forwardobserver:shipLoadLance": {
+    "file": "shipLoadLance.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1062
+  },
+  "local.forwardobserver:shipLoadMain": {
+    "file": "shipLoadMain.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 881
+  },
+  "local.forwardobserver:shipLoadMega": {
+    "file": "shipLoadMega.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1424
+  },
+  "local.forwardobserver:shipLoadPenetrator": {
+    "file": "shipLoadPenetrator.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1034
+  },
+  "local.forwardobserver:shipLoadPenetrators": {
+    "file": "shipLoadPenetrators.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1099
+  },
+  "local.forwardobserver:shipLoadShell": {
+    "file": "shipLoadShell.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 701
+  },
+  "local.forwardobserver:shipLoadShells": {
+    "file": "shipLoadShells.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 792
+  },
+  "local.forwardobserver:shipLoadSmoke": {
+    "file": "shipLoadSmoke.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1214
+  },
+  "local.forwardobserver:shipLoadSmokes": {
+    "file": "shipLoadSmokes.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1231
+  },
+  "local.forwardobserver:shipMinus": {
+    "file": "shipMinus.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 471
+  },
+  "local.forwardobserver:shipSpentArty1": {
+    "file": "shipSpentArty1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1820
+  },
+  "local.forwardobserver:shipSpentArty10": {
+    "file": "shipSpentArty10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1865
+  },
+  "local.forwardobserver:shipSpentArty11": {
+    "file": "shipSpentArty11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2070
+  },
+  "local.forwardobserver:shipSpentArty12": {
+    "file": "shipSpentArty12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1969
+  },
+  "local.forwardobserver:shipSpentArty2": {
+    "file": "shipSpentArty2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1848
+  },
+  "local.forwardobserver:shipSpentArty3": {
+    "file": "shipSpentArty3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1987
+  },
+  "local.forwardobserver:shipSpentArty4": {
+    "file": "shipSpentArty4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1912
+  },
+  "local.forwardobserver:shipSpentArty5": {
+    "file": "shipSpentArty5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1965
+  },
+  "local.forwardobserver:shipSpentArty6": {
+    "file": "shipSpentArty6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1859
+  },
+  "local.forwardobserver:shipSpentArty7": {
+    "file": "shipSpentArty7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2000
+  },
+  "local.forwardobserver:shipSpentArty8": {
+    "file": "shipSpentArty8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1918
+  },
+  "local.forwardobserver:shipSpentArty9": {
+    "file": "shipSpentArty9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2018
+  },
+  "local.forwardobserver:shipSpentBarrage1": {
+    "file": "shipSpentBarrage1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2430
+  },
+  "local.forwardobserver:shipSpentBarrage10": {
+    "file": "shipSpentBarrage10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2492
+  },
+  "local.forwardobserver:shipSpentBarrage11": {
+    "file": "shipSpentBarrage11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2732
+  },
+  "local.forwardobserver:shipSpentBarrage12": {
+    "file": "shipSpentBarrage12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2592
+  },
+  "local.forwardobserver:shipSpentBarrage13": {
+    "file": "shipSpentBarrage13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2730
+  },
+  "local.forwardobserver:shipSpentBarrage14": {
+    "file": "shipSpentBarrage14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2741
+  },
+  "local.forwardobserver:shipSpentBarrage15": {
+    "file": "shipSpentBarrage15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2748
+  },
+  "local.forwardobserver:shipSpentBarrage16": {
+    "file": "shipSpentBarrage16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2775
+  },
+  "local.forwardobserver:shipSpentBarrage2": {
+    "file": "shipSpentBarrage2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2491
+  },
+  "local.forwardobserver:shipSpentBarrage3": {
+    "file": "shipSpentBarrage3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2515
+  },
+  "local.forwardobserver:shipSpentBarrage4": {
+    "file": "shipSpentBarrage4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2439
+  },
+  "local.forwardobserver:shipSpentBarrage5": {
+    "file": "shipSpentBarrage5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2541
+  },
+  "local.forwardobserver:shipSpentBarrage6": {
+    "file": "shipSpentBarrage6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2524
+  },
+  "local.forwardobserver:shipSpentBarrage7": {
+    "file": "shipSpentBarrage7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2604
+  },
+  "local.forwardobserver:shipSpentBarrage8": {
+    "file": "shipSpentBarrage8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2535
+  },
+  "local.forwardobserver:shipSpentBarrage9": {
+    "file": "shipSpentBarrage9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2587
+  },
+  "local.forwardobserver:shipSpentBattery1": {
+    "file": "shipSpentBattery1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2439
+  },
+  "local.forwardobserver:shipSpentBattery10": {
+    "file": "shipSpentBattery10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2506
+  },
+  "local.forwardobserver:shipSpentBattery11": {
+    "file": "shipSpentBattery11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2747
+  },
+  "local.forwardobserver:shipSpentBattery12": {
+    "file": "shipSpentBattery12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2572
+  },
+  "local.forwardobserver:shipSpentBattery2": {
+    "file": "shipSpentBattery2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2421
+  },
+  "local.forwardobserver:shipSpentBattery3": {
+    "file": "shipSpentBattery3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2494
+  },
+  "local.forwardobserver:shipSpentBattery4": {
+    "file": "shipSpentBattery4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2465
+  },
+  "local.forwardobserver:shipSpentBattery5": {
+    "file": "shipSpentBattery5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2543
+  },
+  "local.forwardobserver:shipSpentBattery6": {
+    "file": "shipSpentBattery6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2493
+  },
+  "local.forwardobserver:shipSpentBattery7": {
+    "file": "shipSpentBattery7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2693
+  },
+  "local.forwardobserver:shipSpentBattery8": {
+    "file": "shipSpentBattery8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2452
+  },
+  "local.forwardobserver:shipSpentBattery9": {
+    "file": "shipSpentBattery9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2574
+  },
+  "local.forwardobserver:shipSpentFlare1": {
+    "file": "shipSpentFlare1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2140
+  },
+  "local.forwardobserver:shipSpentLance1": {
+    "file": "shipSpentLance1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2137
+  },
+  "local.forwardobserver:shipSpentMain1": {
+    "file": "shipSpentMain1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1782
+  },
+  "local.forwardobserver:shipSpentMega1": {
+    "file": "shipSpentMega1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2622
+  },
+  "local.forwardobserver:shipSpentSmoke1": {
+    "file": "shipSpentSmoke1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2264
+  },
+  "local.forwardobserver:shipSpentSmoke2": {
+    "file": "shipSpentSmoke2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2156
+  },
+  "local.forwardobserver:shipSpentSmoke3": {
+    "file": "shipSpentSmoke3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2230
+  },
+  "local.forwardobserver:shipSpentSmoke4": {
+    "file": "shipSpentSmoke4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2218
+  },
+  "local.forwardobserver:shot": {
+    "file": "shot.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1035
+  },
+  "local.forwardobserver:shotOut": {
+    "file": "shotOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 976
+  },
+  "local.forwardobserver:splash": {
+    "file": "splash.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1204
+  },
+  "local.forwardobserver:splashOut": {
+    "file": "splashOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1834
+  },
+  "local.forwardobserver:splashOutB": {
+    "file": "splashOutB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2032
+  },
+  "local.forwardobserver:w2_airGrid": {
+    "file": "w2_airGrid.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1718
+  },
+  "local.forwardobserver:w2_airGridB": {
+    "file": "w2_airGridB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2147
+  },
+  "local.forwardobserver:w2_airStop": {
+    "file": "w2_airStop.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1646
+  },
+  "local.forwardobserver:w2_airStopB": {
+    "file": "w2_airStopB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1659
+  },
+  "local.forwardobserver:w2_cancel": {
+    "file": "w2_cancel.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1514
+  },
+  "local.forwardobserver:w2_clear": {
+    "file": "w2_clear.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1143
+  },
+  "local.forwardobserver:w2_clearB": {
+    "file": "w2_clearB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 931
+  },
+  "local.forwardobserver:w2_correct": {
+    "file": "w2_correct.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1924
+  },
+  "local.forwardobserver:w2_correctB": {
+    "file": "w2_correctB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1729
+  },
+  "local.forwardobserver:w2_dataIn": {
+    "file": "w2_dataIn.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2281
+  },
+  "local.forwardobserver:w2_dataInB": {
+    "file": "w2_dataInB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1829
+  },
+  "local.forwardobserver:w2_fireOrder": {
+    "file": "w2_fireOrder.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1586
+  },
+  "local.forwardobserver:w2_fireOrderB": {
+    "file": "w2_fireOrderB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1866
+  },
+  "local.forwardobserver:w2_grid0": {
+    "file": "w2_grid0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 603
+  },
+  "local.forwardobserver:w2_grid00": {
+    "file": "w2_grid00.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 987
+  },
+  "local.forwardobserver:w2_grid01": {
+    "file": "w2_grid01.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 804
+  },
+  "local.forwardobserver:w2_grid02": {
+    "file": "w2_grid02.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 778
+  },
+  "local.forwardobserver:w2_grid03": {
+    "file": "w2_grid03.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 874
+  },
+  "local.forwardobserver:w2_grid04": {
+    "file": "w2_grid04.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 868
+  },
+  "local.forwardobserver:w2_grid05": {
+    "file": "w2_grid05.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 891
+  },
+  "local.forwardobserver:w2_grid06": {
+    "file": "w2_grid06.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 878
+  },
+  "local.forwardobserver:w2_grid07": {
+    "file": "w2_grid07.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 997
+  },
+  "local.forwardobserver:w2_grid08": {
+    "file": "w2_grid08.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 769
+  },
+  "local.forwardobserver:w2_grid09": {
+    "file": "w2_grid09.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 927
+  },
+  "local.forwardobserver:w2_grid1": {
+    "file": "w2_grid1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 468
+  },
+  "local.forwardobserver:w2_grid10": {
+    "file": "w2_grid10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 816
+  },
+  "local.forwardobserver:w2_grid11": {
+    "file": "w2_grid11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 682
+  },
+  "local.forwardobserver:w2_grid12": {
+    "file": "w2_grid12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 701
+  },
+  "local.forwardobserver:w2_grid13": {
+    "file": "w2_grid13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 717
+  },
+  "local.forwardobserver:w2_grid14": {
+    "file": "w2_grid14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 753
+  },
+  "local.forwardobserver:w2_grid15": {
+    "file": "w2_grid15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 775
+  },
+  "local.forwardobserver:w2_grid16": {
+    "file": "w2_grid16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 753
+  },
+  "local.forwardobserver:w2_grid17": {
+    "file": "w2_grid17.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 827
+  },
+  "local.forwardobserver:w2_grid18": {
+    "file": "w2_grid18.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 625
+  },
+  "local.forwardobserver:w2_grid19": {
+    "file": "w2_grid19.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 758
+  },
+  "local.forwardobserver:w2_grid2": {
+    "file": "w2_grid2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 417
+  },
+  "local.forwardobserver:w2_grid20": {
+    "file": "w2_grid20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 770
+  },
+  "local.forwardobserver:w2_grid21": {
+    "file": "w2_grid21.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 627
+  },
+  "local.forwardobserver:w2_grid22": {
+    "file": "w2_grid22.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 632
+  },
+  "local.forwardobserver:w2_grid23": {
+    "file": "w2_grid23.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 657
+  },
+  "local.forwardobserver:w2_grid24": {
+    "file": "w2_grid24.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 678
+  },
+  "local.forwardobserver:w2_grid25": {
+    "file": "w2_grid25.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 721
+  },
+  "local.forwardobserver:w2_grid26": {
+    "file": "w2_grid26.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 712
+  },
+  "local.forwardobserver:w2_grid27": {
+    "file": "w2_grid27.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 763
+  },
+  "local.forwardobserver:w2_grid28": {
+    "file": "w2_grid28.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 638
+  },
+  "local.forwardobserver:w2_grid29": {
+    "file": "w2_grid29.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 726
+  },
+  "local.forwardobserver:w2_grid3": {
+    "file": "w2_grid3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 497
+  },
+  "local.forwardobserver:w2_grid30": {
+    "file": "w2_grid30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 833
+  },
+  "local.forwardobserver:w2_grid31": {
+    "file": "w2_grid31.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 710
+  },
+  "local.forwardobserver:w2_grid32": {
+    "file": "w2_grid32.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 683
+  },
+  "local.forwardobserver:w2_grid33": {
+    "file": "w2_grid33.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 738
+  },
+  "local.forwardobserver:w2_grid34": {
+    "file": "w2_grid34.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 717
+  },
+  "local.forwardobserver:w2_grid35": {
+    "file": "w2_grid35.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 754
+  },
+  "local.forwardobserver:w2_grid36": {
+    "file": "w2_grid36.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 752
+  },
+  "local.forwardobserver:w2_grid37": {
+    "file": "w2_grid37.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 812
+  },
+  "local.forwardobserver:w2_grid38": {
+    "file": "w2_grid38.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 680
+  },
+  "local.forwardobserver:w2_grid39": {
+    "file": "w2_grid39.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 738
+  },
+  "local.forwardobserver:w2_grid4": {
+    "file": "w2_grid4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 520
+  },
+  "local.forwardobserver:w2_grid40": {
+    "file": "w2_grid40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 783
+  },
+  "local.forwardobserver:w2_grid41": {
+    "file": "w2_grid41.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 712
+  },
+  "local.forwardobserver:w2_grid42": {
+    "file": "w2_grid42.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 679
+  },
+  "local.forwardobserver:w2_grid43": {
+    "file": "w2_grid43.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 785
+  },
+  "local.forwardobserver:w2_grid44": {
+    "file": "w2_grid44.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 737
+  },
+  "local.forwardobserver:w2_grid45": {
+    "file": "w2_grid45.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 767
+  },
+  "local.forwardobserver:w2_grid46": {
+    "file": "w2_grid46.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 729
+  },
+  "local.forwardobserver:w2_grid47": {
+    "file": "w2_grid47.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 845
+  },
+  "local.forwardobserver:w2_grid48": {
+    "file": "w2_grid48.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 690
+  },
+  "local.forwardobserver:w2_grid49": {
+    "file": "w2_grid49.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 787
+  },
+  "local.forwardobserver:w2_grid5": {
+    "file": "w2_grid5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 507
+  },
+  "local.forwardobserver:w2_grid50": {
+    "file": "w2_grid50.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 867
+  },
+  "local.forwardobserver:w2_grid51": {
+    "file": "w2_grid51.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 722
+  },
+  "local.forwardobserver:w2_grid52": {
+    "file": "w2_grid52.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 705
+  },
+  "local.forwardobserver:w2_grid53": {
+    "file": "w2_grid53.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 784
+  },
+  "local.forwardobserver:w2_grid54": {
+    "file": "w2_grid54.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 778
+  },
+  "local.forwardobserver:w2_grid55": {
+    "file": "w2_grid55.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 837
+  },
+  "local.forwardobserver:w2_grid56": {
+    "file": "w2_grid56.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 782
+  },
+  "local.forwardobserver:w2_grid57": {
+    "file": "w2_grid57.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 858
+  },
+  "local.forwardobserver:w2_grid58": {
+    "file": "w2_grid58.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 660
+  },
+  "local.forwardobserver:w2_grid59": {
+    "file": "w2_grid59.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 856
+  },
+  "local.forwardobserver:w2_grid6": {
+    "file": "w2_grid6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 484
+  },
+  "local.forwardobserver:w2_grid60": {
+    "file": "w2_grid60.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 853
+  },
+  "local.forwardobserver:w2_grid61": {
+    "file": "w2_grid61.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 702
+  },
+  "local.forwardobserver:w2_grid62": {
+    "file": "w2_grid62.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 732
+  },
+  "local.forwardobserver:w2_grid63": {
+    "file": "w2_grid63.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 745
+  },
+  "local.forwardobserver:w2_grid64": {
+    "file": "w2_grid64.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 760
+  },
+  "local.forwardobserver:w2_grid65": {
+    "file": "w2_grid65.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 768
+  },
+  "local.forwardobserver:w2_grid66": {
+    "file": "w2_grid66.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 785
+  },
+  "local.forwardobserver:w2_grid67": {
+    "file": "w2_grid67.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 807
+  },
+  "local.forwardobserver:w2_grid68": {
+    "file": "w2_grid68.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 709
+  },
+  "local.forwardobserver:w2_grid69": {
+    "file": "w2_grid69.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 828
+  },
+  "local.forwardobserver:w2_grid7": {
+    "file": "w2_grid7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 585
+  },
+  "local.forwardobserver:w2_grid70": {
+    "file": "w2_grid70.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 886
+  },
+  "local.forwardobserver:w2_grid71": {
+    "file": "w2_grid71.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 752
+  },
+  "local.forwardobserver:w2_grid72": {
+    "file": "w2_grid72.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 739
+  },
+  "local.forwardobserver:w2_grid73": {
+    "file": "w2_grid73.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 804
+  },
+  "local.forwardobserver:w2_grid74": {
+    "file": "w2_grid74.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 832
+  },
+  "local.forwardobserver:w2_grid75": {
+    "file": "w2_grid75.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 846
+  },
+  "local.forwardobserver:w2_grid76": {
+    "file": "w2_grid76.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 804
+  },
+  "local.forwardobserver:w2_grid77": {
+    "file": "w2_grid77.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 936
+  },
+  "local.forwardobserver:w2_grid78": {
+    "file": "w2_grid78.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 745
+  },
+  "local.forwardobserver:w2_grid79": {
+    "file": "w2_grid79.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 883
+  },
+  "local.forwardobserver:w2_grid8": {
+    "file": "w2_grid8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 504
+  },
+  "local.forwardobserver:w2_grid80": {
+    "file": "w2_grid80.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 804
+  },
+  "local.forwardobserver:w2_grid81": {
+    "file": "w2_grid81.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 629
+  },
+  "local.forwardobserver:w2_grid82": {
+    "file": "w2_grid82.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 662
+  },
+  "local.forwardobserver:w2_grid83": {
+    "file": "w2_grid83.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 682
+  },
+  "local.forwardobserver:w2_grid84": {
+    "file": "w2_grid84.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 688
+  },
+  "local.forwardobserver:w2_grid85": {
+    "file": "w2_grid85.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 742
+  },
+  "local.forwardobserver:w2_grid86": {
+    "file": "w2_grid86.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 759
+  },
+  "local.forwardobserver:w2_grid87": {
+    "file": "w2_grid87.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 748
+  },
+  "local.forwardobserver:w2_grid88": {
+    "file": "w2_grid88.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 662
+  },
+  "local.forwardobserver:w2_grid89": {
+    "file": "w2_grid89.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 780
+  },
+  "local.forwardobserver:w2_grid9": {
+    "file": "w2_grid9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 564
+  },
+  "local.forwardobserver:w2_grid90": {
+    "file": "w2_grid90.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 967
+  },
+  "local.forwardobserver:w2_grid91": {
+    "file": "w2_grid91.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 822
+  },
+  "local.forwardobserver:w2_grid92": {
+    "file": "w2_grid92.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 757
+  },
+  "local.forwardobserver:w2_grid93": {
+    "file": "w2_grid93.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 917
+  },
+  "local.forwardobserver:w2_grid94": {
+    "file": "w2_grid94.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 901
+  },
+  "local.forwardobserver:w2_grid95": {
+    "file": "w2_grid95.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 933
+  },
+  "local.forwardobserver:w2_grid96": {
+    "file": "w2_grid96.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 905
+  },
+  "local.forwardobserver:w2_grid97": {
+    "file": "w2_grid97.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1006
+  },
+  "local.forwardobserver:w2_grid98": {
+    "file": "w2_grid98.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 764
+  },
+  "local.forwardobserver:w2_grid99": {
+    "file": "w2_grid99.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 965
+  },
+  "local.forwardobserver:w2_gridMinus": {
+    "file": "w2_gridMinus.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 641
+  },
+  "local.forwardobserver:w2_orbGridCall": {
+    "file": "w2_orbGridCall.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2237
+  },
+  "local.forwardobserver:w2_orbGridCallB": {
+    "file": "w2_orbGridCallB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2589
+  },
+  "local.forwardobserver:w2_orbStop": {
+    "file": "w2_orbStop.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1316
+  },
+  "local.forwardobserver:w2_orbStopB": {
+    "file": "w2_orbStopB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1561
+  },
+  "local.forwardobserver:w2_shotOut": {
+    "file": "w2_shotOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 960
+  },
+  "local.forwardobserver:w2_splashOut": {
+    "file": "w2_splashOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1993
+  },
+  "local.forwardobserver:w2_splashOutB": {
+    "file": "w2_splashOutB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2202
+  },
+  "local.forwardobserver:w3_airGrid": {
+    "file": "w3_airGrid.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1574
+  },
+  "local.forwardobserver:w3_airGridB": {
+    "file": "w3_airGridB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1824
+  },
+  "local.forwardobserver:w3_airStop": {
+    "file": "w3_airStop.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1253
+  },
+  "local.forwardobserver:w3_airStopB": {
+    "file": "w3_airStopB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1404
+  },
+  "local.forwardobserver:w3_cancel": {
+    "file": "w3_cancel.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1195
+  },
+  "local.forwardobserver:w3_clear": {
+    "file": "w3_clear.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1034
+  },
+  "local.forwardobserver:w3_clearB": {
+    "file": "w3_clearB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 922
+  },
+  "local.forwardobserver:w3_correct": {
+    "file": "w3_correct.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1451
+  },
+  "local.forwardobserver:w3_correctB": {
+    "file": "w3_correctB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1337
+  },
+  "local.forwardobserver:w3_dataIn": {
+    "file": "w3_dataIn.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1499
+  },
+  "local.forwardobserver:w3_dataInB": {
+    "file": "w3_dataInB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1333
+  },
+  "local.forwardobserver:w3_fireOrder": {
+    "file": "w3_fireOrder.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1279
+  },
+  "local.forwardobserver:w3_fireOrderB": {
+    "file": "w3_fireOrderB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1451
+  },
+  "local.forwardobserver:w3_grid0": {
+    "file": "w3_grid0.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 534
+  },
+  "local.forwardobserver:w3_grid00": {
+    "file": "w3_grid00.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 822
+  },
+  "local.forwardobserver:w3_grid01": {
+    "file": "w3_grid01.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 731
+  },
+  "local.forwardobserver:w3_grid02": {
+    "file": "w3_grid02.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 738
+  },
+  "local.forwardobserver:w3_grid03": {
+    "file": "w3_grid03.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 773
+  },
+  "local.forwardobserver:w3_grid04": {
+    "file": "w3_grid04.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 789
+  },
+  "local.forwardobserver:w3_grid05": {
+    "file": "w3_grid05.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 797
+  },
+  "local.forwardobserver:w3_grid06": {
+    "file": "w3_grid06.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 774
+  },
+  "local.forwardobserver:w3_grid07": {
+    "file": "w3_grid07.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 822
+  },
+  "local.forwardobserver:w3_grid08": {
+    "file": "w3_grid08.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 754
+  },
+  "local.forwardobserver:w3_grid09": {
+    "file": "w3_grid09.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 774
+  },
+  "local.forwardobserver:w3_grid1": {
+    "file": "w3_grid1.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 443
+  },
+  "local.forwardobserver:w3_grid10": {
+    "file": "w3_grid10.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 692
+  },
+  "local.forwardobserver:w3_grid11": {
+    "file": "w3_grid11.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 612
+  },
+  "local.forwardobserver:w3_grid12": {
+    "file": "w3_grid12.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 606
+  },
+  "local.forwardobserver:w3_grid13": {
+    "file": "w3_grid13.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 659
+  },
+  "local.forwardobserver:w3_grid14": {
+    "file": "w3_grid14.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 643
+  },
+  "local.forwardobserver:w3_grid15": {
+    "file": "w3_grid15.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 683
+  },
+  "local.forwardobserver:w3_grid16": {
+    "file": "w3_grid16.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 671
+  },
+  "local.forwardobserver:w3_grid17": {
+    "file": "w3_grid17.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 707
+  },
+  "local.forwardobserver:w3_grid18": {
+    "file": "w3_grid18.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 625
+  },
+  "local.forwardobserver:w3_grid19": {
+    "file": "w3_grid19.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 677
+  },
+  "local.forwardobserver:w3_grid2": {
+    "file": "w3_grid2.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 454
+  },
+  "local.forwardobserver:w3_grid20": {
+    "file": "w3_grid20.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 673
+  },
+  "local.forwardobserver:w3_grid21": {
+    "file": "w3_grid21.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 576
+  },
+  "local.forwardobserver:w3_grid22": {
+    "file": "w3_grid22.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 597
+  },
+  "local.forwardobserver:w3_grid23": {
+    "file": "w3_grid23.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 648
+  },
+  "local.forwardobserver:w3_grid24": {
+    "file": "w3_grid24.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 612
+  },
+  "local.forwardobserver:w3_grid25": {
+    "file": "w3_grid25.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 667
+  },
+  "local.forwardobserver:w3_grid26": {
+    "file": "w3_grid26.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 635
+  },
+  "local.forwardobserver:w3_grid27": {
+    "file": "w3_grid27.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 691
+  },
+  "local.forwardobserver:w3_grid28": {
+    "file": "w3_grid28.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 581
+  },
+  "local.forwardobserver:w3_grid29": {
+    "file": "w3_grid29.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 628
+  },
+  "local.forwardobserver:w3_grid3": {
+    "file": "w3_grid3.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 504
+  },
+  "local.forwardobserver:w3_grid30": {
+    "file": "w3_grid30.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 706
+  },
+  "local.forwardobserver:w3_grid31": {
+    "file": "w3_grid31.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 625
+  },
+  "local.forwardobserver:w3_grid32": {
+    "file": "w3_grid32.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 634
+  },
+  "local.forwardobserver:w3_grid33": {
+    "file": "w3_grid33.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 689
+  },
+  "local.forwardobserver:w3_grid34": {
+    "file": "w3_grid34.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 667
+  },
+  "local.forwardobserver:w3_grid35": {
+    "file": "w3_grid35.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 681
+  },
+  "local.forwardobserver:w3_grid36": {
+    "file": "w3_grid36.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 666
+  },
+  "local.forwardobserver:w3_grid37": {
+    "file": "w3_grid37.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 736
+  },
+  "local.forwardobserver:w3_grid38": {
+    "file": "w3_grid38.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 635
+  },
+  "local.forwardobserver:w3_grid39": {
+    "file": "w3_grid39.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 679
+  },
+  "local.forwardobserver:w3_grid4": {
+    "file": "w3_grid4.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 515
+  },
+  "local.forwardobserver:w3_grid40": {
+    "file": "w3_grid40.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 709
+  },
+  "local.forwardobserver:w3_grid41": {
+    "file": "w3_grid41.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 643
+  },
+  "local.forwardobserver:w3_grid42": {
+    "file": "w3_grid42.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 649
+  },
+  "local.forwardobserver:w3_grid43": {
+    "file": "w3_grid43.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 704
+  },
+  "local.forwardobserver:w3_grid44": {
+    "file": "w3_grid44.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 687
+  },
+  "local.forwardobserver:w3_grid45": {
+    "file": "w3_grid45.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 707
+  },
+  "local.forwardobserver:w3_grid46": {
+    "file": "w3_grid46.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 677
+  },
+  "local.forwardobserver:w3_grid47": {
+    "file": "w3_grid47.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 726
+  },
+  "local.forwardobserver:w3_grid48": {
+    "file": "w3_grid48.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 668
+  },
+  "local.forwardobserver:w3_grid49": {
+    "file": "w3_grid49.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 688
+  },
+  "local.forwardobserver:w3_grid5": {
+    "file": "w3_grid5.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 501
+  },
+  "local.forwardobserver:w3_grid50": {
+    "file": "w3_grid50.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 757
+  },
+  "local.forwardobserver:w3_grid51": {
+    "file": "w3_grid51.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 662
+  },
+  "local.forwardobserver:w3_grid52": {
+    "file": "w3_grid52.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 673
+  },
+  "local.forwardobserver:w3_grid53": {
+    "file": "w3_grid53.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 704
+  },
+  "local.forwardobserver:w3_grid54": {
+    "file": "w3_grid54.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 698
+  },
+  "local.forwardobserver:w3_grid55": {
+    "file": "w3_grid55.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 744
+  },
+  "local.forwardobserver:w3_grid56": {
+    "file": "w3_grid56.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 702
+  },
+  "local.forwardobserver:w3_grid57": {
+    "file": "w3_grid57.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 756
+  },
+  "local.forwardobserver:w3_grid58": {
+    "file": "w3_grid58.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 675
+  },
+  "local.forwardobserver:w3_grid59": {
+    "file": "w3_grid59.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 735
+  },
+  "local.forwardobserver:w3_grid6": {
+    "file": "w3_grid6.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 470
+  },
+  "local.forwardobserver:w3_grid60": {
+    "file": "w3_grid60.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 774
+  },
+  "local.forwardobserver:w3_grid61": {
+    "file": "w3_grid61.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 669
+  },
+  "local.forwardobserver:w3_grid62": {
+    "file": "w3_grid62.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 660
+  },
+  "local.forwardobserver:w3_grid63": {
+    "file": "w3_grid63.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 701
+  },
+  "local.forwardobserver:w3_grid64": {
+    "file": "w3_grid64.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 699
+  },
+  "local.forwardobserver:w3_grid65": {
+    "file": "w3_grid65.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 734
+  },
+  "local.forwardobserver:w3_grid66": {
+    "file": "w3_grid66.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 703
+  },
+  "local.forwardobserver:w3_grid67": {
+    "file": "w3_grid67.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 732
+  },
+  "local.forwardobserver:w3_grid68": {
+    "file": "w3_grid68.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 676
+  },
+  "local.forwardobserver:w3_grid69": {
+    "file": "w3_grid69.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 742
+  },
+  "local.forwardobserver:w3_grid7": {
+    "file": "w3_grid7.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 539
+  },
+  "local.forwardobserver:w3_grid70": {
+    "file": "w3_grid70.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 823
+  },
+  "local.forwardobserver:w3_grid71": {
+    "file": "w3_grid71.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 715
+  },
+  "local.forwardobserver:w3_grid72": {
+    "file": "w3_grid72.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 719
+  },
+  "local.forwardobserver:w3_grid73": {
+    "file": "w3_grid73.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 760
+  },
+  "local.forwardobserver:w3_grid74": {
+    "file": "w3_grid74.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 789
+  },
+  "local.forwardobserver:w3_grid75": {
+    "file": "w3_grid75.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 827
+  },
+  "local.forwardobserver:w3_grid76": {
+    "file": "w3_grid76.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 820
+  },
+  "local.forwardobserver:w3_grid77": {
+    "file": "w3_grid77.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 830
+  },
+  "local.forwardobserver:w3_grid78": {
+    "file": "w3_grid78.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 734
+  },
+  "local.forwardobserver:w3_grid79": {
+    "file": "w3_grid79.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 816
+  },
+  "local.forwardobserver:w3_grid8": {
+    "file": "w3_grid8.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 458
+  },
+  "local.forwardobserver:w3_grid80": {
+    "file": "w3_grid80.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 693
+  },
+  "local.forwardobserver:w3_grid81": {
+    "file": "w3_grid81.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 615
+  },
+  "local.forwardobserver:w3_grid82": {
+    "file": "w3_grid82.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 607
+  },
+  "local.forwardobserver:w3_grid83": {
+    "file": "w3_grid83.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 635
+  },
+  "local.forwardobserver:w3_grid84": {
+    "file": "w3_grid84.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 649
+  },
+  "local.forwardobserver:w3_grid85": {
+    "file": "w3_grid85.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 675
+  },
+  "local.forwardobserver:w3_grid86": {
+    "file": "w3_grid86.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 668
+  },
+  "local.forwardobserver:w3_grid87": {
+    "file": "w3_grid87.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 685
+  },
+  "local.forwardobserver:w3_grid88": {
+    "file": "w3_grid88.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 620
+  },
+  "local.forwardobserver:w3_grid89": {
+    "file": "w3_grid89.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 679
+  },
+  "local.forwardobserver:w3_grid9": {
+    "file": "w3_grid9.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 511
+  },
+  "local.forwardobserver:w3_grid90": {
+    "file": "w3_grid90.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 768
+  },
+  "local.forwardobserver:w3_grid91": {
+    "file": "w3_grid91.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 671
+  },
+  "local.forwardobserver:w3_grid92": {
+    "file": "w3_grid92.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 688
+  },
+  "local.forwardobserver:w3_grid93": {
+    "file": "w3_grid93.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 726
+  },
+  "local.forwardobserver:w3_grid94": {
+    "file": "w3_grid94.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 713
+  },
+  "local.forwardobserver:w3_grid95": {
+    "file": "w3_grid95.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 749
+  },
+  "local.forwardobserver:w3_grid96": {
+    "file": "w3_grid96.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 762
+  },
+  "local.forwardobserver:w3_grid97": {
+    "file": "w3_grid97.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 770
+  },
+  "local.forwardobserver:w3_grid98": {
+    "file": "w3_grid98.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 713
+  },
+  "local.forwardobserver:w3_grid99": {
+    "file": "w3_grid99.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 769
+  },
+  "local.forwardobserver:w3_gridMinus": {
+    "file": "w3_gridMinus.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 598
+  },
+  "local.forwardobserver:w3_orbGridCall": {
+    "file": "w3_orbGridCall.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1966
+  },
+  "local.forwardobserver:w3_orbGridCallB": {
+    "file": "w3_orbGridCallB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2259
+  },
+  "local.forwardobserver:w3_orbStop": {
+    "file": "w3_orbStop.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1201
+  },
+  "local.forwardobserver:w3_orbStopB": {
+    "file": "w3_orbStopB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1300
+  },
+  "local.forwardobserver:w3_shotOut": {
+    "file": "w3_shotOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 901
+  },
+  "local.forwardobserver:w3_splashOut": {
+    "file": "w3_splashOut.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1775
+  },
+  "local.forwardobserver:w3_splashOutB": {
+    "file": "w3_splashOutB.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2002
+  }
+}

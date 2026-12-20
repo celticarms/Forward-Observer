@@ -1,0 +1,50 @@
+# Forward Observer 0.1.4
+
+Single-player prototype for Dropnauts build 0bd3b852.
+
+## Getting started
+
+Open **Mods → Open mods folder** and copy in the **local.forwardobserver** folder. Enable **Forward Observer**, allow **Run code** and select **Reload mods**. The script adds the equipment and automation together. Without consent there is no LD-1 in the armoury.
+
+Build the Armoury and give a Recon the **LD-1** as their primary weapon for 25 credits. This trades their rifle for a non-damaging laser designator. On the tactical map, stop with a clear view of the enemy and set the observer to **Free fire**. That setting authorizes automatic spending of ship or base resources. Choose **Hold fire** to stop. Return fire also disallows automatic requests.
+
+## What Watchdog calls
+
+| Eligible target within 150 m | Support | Minimum separation |
+| --- | --- | --- |
+| Hostile vehicle | One orbital main-gun round | 35 m |
+| Three or more hostile infantry within 12 m of a marked soldier | Gun strafing run by a ready crewed aircraft | 50 m |
+
+The observer checks vehicles first. A red line and ring show a three-second lock. The team shares one automatic request at a time and waits at least 60 simulation seconds between successful calls. The planner still checks supply, restrictions, available craft and orbital conditions. The observer leaves an open planner or an outstanding player request alone when acquiring a new target.
+
+The minimum distances are additional buffers around the mark. The observer also checks the planner's danger-close footprint. Moving the observer, losing sight, switching to Hold fire or detecting a friendly too close cancels the request while the observer can still stop it. Shells already fired and bullets already in flight cannot be recalled. The pilot follows the laser on approach and flies a fixed line during each pass. The ship tracks until it fires.
+
+## Radio
+
+Three synthetic Watchdog voices rotate between missions. The same voice stays on the radio through the entire exchange, including cancellations. Watchdog alternates between spelling out A-F-A-T-D-S and saying a quick “AF-at-ds.” The pilot or ship matches that pronunciation when replying “Watchdog, AFATDS received.” The voice rotation uses no game random numbers.
+
+Watchdog opens with the rough grid and “AFATDS inbound.” The AFATDS panel represents a digital nine-line within the mod. The air brief uses a virtual approach point called Anvil, 300 m back along the planner heading. The ship gets a separate nine-field main-gun request. The assigned crew acknowledges receipt, reads back the updated grid and elevation, then confirms the mission. Watchdog confirms the readback. The panel identifies the actual aircraft or ship and displays the last two transmissions.
+
+The rough grid uses local X and Z rounded to the nearest ten metres. For a mark at X 123 m, Z 38 m, Watchdog says “one two, zero four.” Negative coordinates get a spoken “minus.” The opening grid stays fixed while Watchdog speaks. The crew reads back the current position in metres when its turn comes. The panel also shows metres. The planner receives the original unrounded laser mark.
+
+Aircraft start transiting during the brief. The ship waits for the readback and fire command before submitting the shot. Shot and splash follow the game's round and impact events. Use normal speed for the best timing. Accelerated time can make speech lag the action. The base game's voice lines can overlap. Voice volume follows the game's voice mixer.
+
+The 698 offline clips include 40 alternate takes. Watchdog uses a field radio, the pilot a cockpit headset and the ship's fire control officer a cleaner channel. All voices were rendered locally with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) and [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). No player recordings, downloads or speech software are needed to play.
+
+## Weapon reports
+
+On automatic gun runs, the pilot names the fitted gun during the readback. Dropnauts counts shots during each pass. The pilot reports the total across all passes on departure, and the panel shows the same count. A fighter with the heavy machine cannon refit calls out 40 mm. Stock fighter nose guns use the game's heavy machine gun designation. Other aircraft can report twin 30 mm cannons, a 20 mm chin gun, a rotary gun, a chin machine gun or a Gatling. Dropnauts gives no separate AP or HE designation for these aircraft guns.
+
+The ship confirms its main gun and one heavy shell before the automatic fire order. The mod checks the dispatched mission against that readback. Aircraft refits change the callout automatically. The automatic target and weapon choices listed above are unchanged.
+
+With a conscious LD-1 Recon in the field, player orders in the support planner also get a short crew report. This works on Hold fire. Selecting a weapon without dispatching it produces no call. A manual report never issues another order. These reports cover gun runs, rockets, bombs, cluster bombs, orbital guns, turret salvos, the lance, smoke and illumination. They exclude loiter patrols and transport pods.
+
+Manual ship reports count shells fired, including partial salvos, and combine guns in one artillery volley. The main gun uses a heavy shell, the mega cannon a colossal shell and the precision lance a penetrator. Only the HE salvo is labeled high explosive. Gun runs and door guns use native shot counters. Bombs use the remaining payload. Rockets use the magazine change or, for aircraft without a magazine, the launcher's timer reset on each release.
+
+## Compatibility and testing
+
+This uses the documented script, weapon, prop and sound interfaces plus private tactical planner, loadout, ammunition, line of sight, targeting and projection fields and methods. A game update can change those interfaces. Weapon names and ammo descriptions match build 0bd3b852. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
+
+There are no custom campaign fields or seed changes. The temporary lock and radio exchange reset on site changes and loads. Re-equip a conventional weapon before removing the mod. Use a separate save for testing. No live save round trip or multiplayer run has been verified.
+
+Tested in memory with the installed desktop scanner, mod loader, native infantry, vehicles, navigation, planner, aircraft and orbital simulation. Test graphics, audio output and damage receivers were stand-ins. The live tactical HUD, audio mix and weapon appearance still need an in-game check.

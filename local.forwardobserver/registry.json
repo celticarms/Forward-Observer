@@ -1,0 +1,11 @@
+[
+  {
+    "id": "local.forwardobserver:optics",
+    "name": "LD-1 laser designator",
+    "bbox": [0.45, 0.19, 0.18],
+    "worlds": ["units-friendly"],
+    "source": "module",
+    "placeholder": false,
+    "tags": ["hand-weapon"]
+  }
+]
