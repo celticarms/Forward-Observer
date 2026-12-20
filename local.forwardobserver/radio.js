@@ -1,4 +1,5 @@
 import { manualReports, shipReport, trackAircraft } from './ordnance.js'
+import { makeSheet } from './sheet.js'
 
 // All positions and headings use the game's local map and CAS planner conventions.
 const bearing = radians => (Math.round(radians * 180 / Math.PI) % 360 + 360) % 360
@@ -93,10 +94,12 @@ export function performanceFor(bank, prefix) {
 export async function makeRadio(api) {
   const bank = await (await fetch(api.url + 'sfx/voice/observer/manifest.json')).json()
   const delivery = performanceFor(bank, api.id + ':')
+  const sheet = makeSheet()
   const queue = []
   const pending = []
   let manual, mission, busyUntil = 0, nextExchange = 0
   function reset() {
+    sheet.hide()
     mission = null
     pending.length = 0
     manual = manualReports((asset, report) => pending.push({ asset, report }))
@@ -168,9 +171,31 @@ export async function makeRadio(api) {
   }
 
   function sent(g) {
+    mission.game = g
     if (mission.air) mission.meter = trackAircraft(g, mission.lock.row.strike)
     else say(mission.asset, 'fireOut', 'Fire, out.')
   }
+
+  // Only credit the marked unit to this sortie or shell. A casualty elsewhere
+  // in the group, a downed unit or a kill by another shooter isn't confirmation.
+  api.on('unitKilled', (unit, from, g) => {
+    if (!mission?.lock || mission.ended || mission.game !== g || unit !== mission.lock.t) return
+    const { lock, air, impact } = mission
+    if (air) {
+      const strike = lock.row?.strike
+      if (from && from === strike?.shooter) lock.destroyed = true
+      return
+    }
+    // In e231ebc4 a vehicle killed by blast damage may pass a null attacker.
+    // The engine records the blast source before applying either damage pulse.
+    if (!impact || impact.time !== g.time) return
+    const blast = g.lastBlast
+    const inBlast = unit.isVehicle && g._blastD > 0 && blast?.t === impact.time
+    const source = from ?? (inBlast ? blast.by : null)
+    if (source?.isOrbital && source.pos && source.pos.x === impact.x && source.pos.z === impact.z) {
+      lock.destroyed = true
+    }
+  })
 
   // Only the specific mission handed back by cas.send can drive replies.
   api.on('orbitalRound', (g, fm) => {
@@ -183,18 +208,31 @@ export async function makeRadio(api) {
   })
   api.on('orbitalImpact', (g, x, z, fm) => {
     if (!fm || mission?.lock?.row?.fm !== fm || mission.ended) return
+    // The event precedes damage. Wait until the next update for unitKilled.
+    mission.impact = { x, z, time: g.time }
+  })
+
+  function finishImpact() {
     say(mission.asset, 'splash', 'Splash, over.')
-    say(watch, 'splashOut', 'Splash, out. End of mission, over.')
+    if (mission.lock.destroyed) {
+      say(watch, 'splashDestroyed', 'Splash, out. Target destroyed. End of mission, over.')
+    } else say(watch, 'splashOut', 'Splash, out. End of mission, over.')
     say(mission.asset, 'end', 'End of mission, out.')
     mission.ended = true
-  })
+  }
 
   function flight() {
     const { lock, asset } = mission
     const s = lock.row?.strike
     if (!s) return
     mission.meter.sample()
-    if (s.phase === 'falling' || s.hp <= 0) {
+    if (lock.destroyed) {
+      queue.length = 0
+      say(watch, 'destroyed', 'Target destroyed.')
+      expenditure()
+      say(asset, 'off', 'Off target. Returning to base.')
+      mission.ended = true
+    } else if (s.phase === 'falling' || s.hp <= 0) {
       queue.length = 0
       say(watch, 'cancel', 'Aircraft lost. Cancel request.')
       mission.ended = true
@@ -222,13 +260,17 @@ export async function makeRadio(api) {
       report(packet)
     }
     if (!mission) return
+    if (!mission.ended && mission.impact) finishImpact()
     if (!mission.ended && mission.air) flight()
     if (!mission.ended && mission.lock.row?.fm?.state === 'aborted') cancelled('Mission cancelled.')
     const now = performance.now()
     if (now < busyUntil) return
     if (!queue.length) {
       if (mission.ended && mission.until === Infinity) mission.until = now + 2400
-      if (now > mission.until) mission = null
+      if (now > mission.until) {
+        mission = null
+        sheet.hide()
+      }
       return
     }
     if (queue[0].load) {
@@ -257,25 +299,27 @@ export async function makeRadio(api) {
     if (!mission || !ctx.canvas) return
     const { air, asset, log, lock } = mission
     const width = 340, height = mission.passive ? 65 : air ? 292 : 268
-    const scale = Math.min(window.devicePixelRatio || 1, ctx.canvas.width / 920, ctx.canvas.height / 610)
-    ctx.save()
-    ctx.scale(scale, scale)
-    ctx.translate(ctx.canvas.width / scale - width - 18, Math.max(72, (ctx.canvas.height / scale - height) * .37))
+    ctx = sheet.begin(ctx, height)
     ctx.fillStyle = 'rgba(8,18,25,.92)'
     ctx.fillRect(0, 0, width, height)
+    ctx.fillStyle = '#15343c'
+    ctx.fillRect(0, 0, width, 34)
     ctx.fillStyle = '#6edacb'
     ctx.fillRect(0, 0, 3, height)
+    for (const x of [319, 324]) {
+      for (const y of [11, 16, 21]) ctx.fillRect(x, y, 2, 2)
+    }
     ctx.font = 'bold 12px monospace'
     ctx.textAlign = 'left'
     ctx.textBaseline = 'middle'
     if (mission.passive) {
-      ctx.fillText('SUPPORT  /  ' + asset.toUpperCase(), 14, 18, 312)
+      ctx.fillText('SUPPORT  /  ' + asset.toUpperCase(), 14, 18, 295)
       ctx.fillStyle = '#f0f5f7'
       ctx.fillText(log[0]?.line || '', 14, 43, 312)
       ctx.restore()
       return
     }
-    ctx.fillText((air ? 'AIR' : 'ORBITAL') + '  /  AFATDS 9-LINE   ' + asset.toUpperCase(), 14, 18, 312)
+    ctx.fillText((air ? 'AIR' : 'ORBITAL') + '  /  AFATDS 9-LINE   ' + asset.toUpperCase(), 14, 18, 295)
     ctx.font = '12px monospace'
     const d = data(g, lock)
     d.lines.forEach(([name, value], i) => {

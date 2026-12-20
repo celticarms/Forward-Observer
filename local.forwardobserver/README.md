@@ -1,4 +1,4 @@
-# Forward Observer 0.1.5
+# Forward Observer 0.1.6
 
 Single-player prototype for Dropnauts build e231ebc4.
 
@@ -23,15 +23,21 @@ The minimum distances are additional buffers around the mark. The observer also 
 
 ## Radio
 
+Drag the teal header to move the call-for-fire sheet. Double-click the header to reset it. Air, orbital and shorter support reports share one position, saved in the local game profile. The sheet stays on screen when you resize the window.
+
+Watchdog calls **“Target destroyed”** when the assigned aircraft or orbital shell kills the marked unit. The pilot reports the rounds fired and heads home. For orbital fire, Watchdog confirms destruction in the splash reply. Losing sight, downing a target or hitting another member of the group does not confirm a kill.
+
 Three synthetic Watchdog voices rotate between missions. The same voice stays on the radio through the entire exchange, including cancellations. Watchdog alternates between spelling out A-F-A-T-D-S and saying a quick “AF-at-ds.” The pilot or ship matches that pronunciation when replying “Watchdog, AFATDS received.” The voice rotation uses no game random numbers.
 
 Watchdog opens with the rough grid and “AFATDS inbound.” The AFATDS panel represents a digital nine-line within the mod. The air brief uses a virtual approach point called Anvil, 300 m back along the planner heading. The ship gets a separate nine-field main-gun request. The assigned crew acknowledges receipt, reads back the updated grid and elevation, then confirms the mission. Watchdog confirms the readback. The panel identifies the actual aircraft or ship and displays the last two transmissions.
 
 The rough grid uses local X and Z rounded to the nearest ten metres. For a mark at X 123 m, Z 38 m, Watchdog says “one two, zero four.” Negative coordinates get a spoken “minus.” The opening grid stays fixed while Watchdog speaks. The crew reads back the current position in metres when its turn comes. The panel also shows metres. The planner receives the original unrounded laser mark.
 
-Aircraft start transiting during the brief. The ship waits for the readback and fire command before submitting the shot. Shot and splash follow the game's round and impact events. Use normal speed for the best timing. Accelerated time can make speech lag the action. The base game's voice lines can overlap. Voice volume follows the game's voice mixer.
+Aircraft start transiting during the brief. The ship waits for the readback and fire command before submitting the shot. Shot and splash follow the game's round and impact events. Use normal speed for the best timing. Accelerated time can make speech lag the action. Voice volume follows the game's voice mixer.
 
-The 698 offline clips include 40 alternate takes. Watchdog uses a field radio, the pilot a cockpit headset and the ship's fire control officer a cleaner channel. All voices were rendered locally with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) and [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). No player recordings, downloads or speech software are needed to play.
+While Forward Observer is enabled, it silences the four stock Bulwark radio clips for mission received, shot, splash and rounds complete. This applies to manual fire missions too, even if script consent is off. Watchdog and the mod’s ship crew keep their own dialogue. Danger-close warnings, extraction, air alerts and weapon sounds are unchanged. Disable the mod and reload to restore the stock clips.
+
+The 704 offline clips include 40 alternate takes. Watchdog uses a field radio, the pilot a cockpit headset and the ship's fire control officer a cleaner channel. All voices were rendered locally with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) and [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx). No player recordings, downloads or speech software are needed to play.
 
 ## Weapon reports
 
@@ -45,8 +51,10 @@ Manual ship reports count shells fired, including partial salvos, and combine gu
 
 ## Compatibility and testing
 
-This uses the documented script, weapon, prop and sound interfaces plus private squad job timing, tactical planner, loadout, ammunition, line of sight, targeting and projection fields and methods. A game update can change those interfaces. Weapon names and ammo descriptions match build e231ebc4. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
+This uses the documented script, weapon, prop and sound interfaces plus private strike and blast attribution, squad job timing, tactical planner, loadout, ammunition, line of sight, targeting and projection fields and methods. A game update can change those interfaces. Weapon names and ammo descriptions match build e231ebc4. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
 
 There are no custom campaign fields or seed changes. The temporary lock and radio exchange reset on site changes and loads. Re-equip a conventional weapon before removing the mod. Use a separate save for testing. No live save round trip or multiplayer run has been verified.
 
-Tested in an isolated single-player campaign on e231ebc4 with staged targets. The refitted Shrike called twin 30 mm nose cannons and reported 29 rounds. The stock Shrike called its chin rotary gun. An Autonomous Recon stopped hauling when the laser came on and resumed work when it went out. The orbital test also released the observer at muzzle exit. Separate automated checks covered player orders, cancellations, job settings and site resets.
+In a live 0.1.6 single-player test on e231ebc4, a Shrike killed the marked infantryman and an orbital main-gun shell destroyed the marked tank. Watchdog confirmed each kill once. The test used stationary targets with one hit point and normal in-game damage. The draggable sheet uses the desktop tactical UI and browser storage, which may change with game updates.
+
+Earlier live checks covered the Shrike’s stock and refitted guns, automatic job suspension during guidance and job resumption after release. Separate automated checks cover player orders, cancellations, job settings and site resets.

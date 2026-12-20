@@ -224,6 +224,15 @@
     ],
     "ms": 1421
   },
+  "local.forwardobserver:destroyed": {
+    "file": "destroyed.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1193
+  },
   "local.forwardobserver:end": {
     "file": "end.wav",
     "vol": 0.86,
@@ -3905,6 +3914,15 @@
     ],
     "ms": 1204
   },
+  "local.forwardobserver:splashDestroyed": {
+    "file": "splashDestroyed.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2891
+  },
   "local.forwardobserver:splashOut": {
     "file": "splashOut.wav",
     "vol": 0.86,
@@ -4021,6 +4039,15 @@
       1
     ],
     "ms": 1829
+  },
+  "local.forwardobserver:w2_destroyed": {
+    "file": "w2_destroyed.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1368
   },
   "local.forwardobserver:w2_fireOrder": {
     "file": "w2_fireOrder.wav",
@@ -5084,6 +5111,15 @@
     ],
     "ms": 960
   },
+  "local.forwardobserver:w2_splashDestroyed": {
+    "file": "w2_splashDestroyed.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 3251
+  },
   "local.forwardobserver:w2_splashOut": {
     "file": "w2_splashOut.wav",
     "vol": 0.86,
@@ -5200,6 +5236,15 @@
       1
     ],
     "ms": 1333
+  },
+  "local.forwardobserver:w3_destroyed": {
+    "file": "w3_destroyed.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 1179
   },
   "local.forwardobserver:w3_fireOrder": {
     "file": "w3_fireOrder.wav",
@@ -6262,6 +6307,15 @@
       1
     ],
     "ms": 901
+  },
+  "local.forwardobserver:w3_splashDestroyed": {
+    "file": "w3_splashDestroyed.wav",
+    "vol": 0.86,
+    "rate": [
+      1,
+      1
+    ],
+    "ms": 2824
   },
   "local.forwardobserver:w3_splashOut": {
     "file": "w3_splashOut.wav",

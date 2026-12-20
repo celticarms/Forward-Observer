@@ -196,6 +196,12 @@ export default async function setup(api) {
       return
     }
     if (g.paused) return
+    // End guidance before the dead mark is mistaken for a broken laser.
+    // Recall any remaining passes, leaving the pilot's actual round count intact.
+    if (lock?.destroyed && lock.row?.strike) {
+      if (guiding(lock.row)) cas.abort(g, lock.row)
+      release()
+    }
     // Passive reports for manual support require an observer in the field.
     // They do not authorize automatic requests or change the player's plan.
     const listening = g.squad.some(u => onMap(u) && u.alive && !u.downed &&

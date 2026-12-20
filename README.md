@@ -23,7 +23,15 @@ You can leave the Recon on **Autonomous**. Watchdog pauses jobs while the laser 
 
 **Automatic requests spend normal support resources.** Select **Hold fire** to stop new calls. Shots already fired cannot be recalled.
 
+## Call-for-fire sheet
+
+Drag the teal header to move the nine-line. The air and orbital sheets remember the same position in your local profile. Double-click the header to reset it.
+
 ## Radio
+
+Watchdog calls **“Target destroyed”** when the assigned strike kills the marked unit. [Hear the new air and orbital confirmations](examples/Target-destroyed-0.1.6.wav). A downed target or a kill by another shooter won’t trigger the call.
+
+Forward Observer silences the four stock Bulwark fire-mission lines, including during manual missions. The mod’s ship replies still play. Danger-close warnings, extraction and air alerts keep their original audio.
 
 Three synthetic Watchdog voices rotate between requests. The pilot or ship confirms the grid, elevation and weapon. Pilots report rounds fired across all passes when leaving the target. With an LD-1 Recon present, manual planner orders also receive short crew reports.
 
@@ -33,6 +41,6 @@ The package includes the voices for offline play. Hear a [gun run](examples/Air-
 
 ## Compatibility
 
-Forward Observer **0.1.5** was tested in a single-player campaign on Dropnauts build `e231ebc4`. Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
+Forward Observer **0.1.6** was tested in a single-player campaign on Dropnauts build `e231ebc4`. Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
 
 See the [player guide](local.forwardobserver/README.md) for target rules, cancellation, voice credits and compatibility. [Report an issue](https://github.com/celticarms/Forward-Observer/issues) with the game build, mod version and what happened.

@@ -1,0 +1,6 @@
+{
+  "vo_bulwark_mission_1": { "file": "quiet.wav", "vol": 0 },
+  "vo_bulwark_shot_1": { "file": "quiet.wav", "vol": 0 },
+  "vo_bulwark_splash_1": { "file": "quiet.wav", "vol": 0 },
+  "vo_bulwark_complete_1": { "file": "quiet.wav", "vol": 0 }
+}
