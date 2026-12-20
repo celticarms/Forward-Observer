@@ -1,12 +1,14 @@
-# Forward Observer 0.1.4
+# Forward Observer 0.1.5
 
-Single-player prototype for Dropnauts build 0bd3b852.
+Single-player prototype for Dropnauts build e231ebc4.
 
 ## Getting started
 
 Open **Mods → Open mods folder** and copy in the **local.forwardobserver** folder. Enable **Forward Observer**, allow **Run code** and select **Reload mods**. The script adds the equipment and automation together. Without consent there is no LD-1 in the armoury.
 
-Build the Armoury and give a Recon the **LD-1** as their primary weapon for 25 credits. This trades their rifle for a non-damaging laser designator. On the tactical map, stop with a clear view of the enemy and set the observer to **Free fire**. That setting authorizes automatic spending of ship or base resources. Choose **Hold fire** to stop. Return fire also disallows automatic requests.
+Build the Armoury and give a Recon the **LD-1** as their primary weapon for 25 ship supply. This trades their rifle for a non-damaging laser designator. On the tactical map, stop with a clear view of the enemy and set the observer to **Free fire**. That setting authorizes automatic spending of ship or base resources. Choose **Hold fire** to stop. Return fire also disallows automatic requests.
+
+Leave the Recon on **Autonomous** if you want them to work between calls. As the red laser appears, the observer drops their current automatic job and stops picking up new ones. When the laser goes out, the game can assign work again. Manual stays Manual, and player orders still take priority. A Recon carrying cargo or another soldier waits until their hands are free.
 
 ## What Watchdog calls
 
@@ -35,7 +37,7 @@ The 698 offline clips include 40 alternate takes. Watchdog uses a field radio, t
 
 On automatic gun runs, the pilot names the fitted gun during the readback. Dropnauts counts shots during each pass. The pilot reports the total across all passes on departure, and the panel shows the same count. A fighter with the heavy machine cannon refit calls out 40 mm. Stock fighter nose guns use the game's heavy machine gun designation. Other aircraft can report twin 30 mm cannons, a 20 mm chin gun, a rotary gun, a chin machine gun or a Gatling. Dropnauts gives no separate AP or HE designation for these aircraft guns.
 
-The ship confirms its main gun and one heavy shell before the automatic fire order. The mod checks the dispatched mission against that readback. Aircraft refits change the callout automatically. The automatic target and weapon choices listed above are unchanged.
+The ship confirms its main gun and one heavy shell before the automatic fire order. The mod checks the dispatched mission against that readback. Aircraft refits change the callout automatically. A Shrike with the nose cannon refit calls twin 30 mm cannons. A stock Shrike calls the chin rotary gun. The game supplies one round count for the whole strike. The automatic target and weapon choices listed above are unchanged.
 
 With a conscious LD-1 Recon in the field, player orders in the support planner also get a short crew report. This works on Hold fire. Selecting a weapon without dispatching it produces no call. A manual report never issues another order. These reports cover gun runs, rockets, bombs, cluster bombs, orbital guns, turret salvos, the lance, smoke and illumination. They exclude loiter patrols and transport pods.
 
@@ -43,8 +45,8 @@ Manual ship reports count shells fired, including partial salvos, and combine gu
 
 ## Compatibility and testing
 
-This uses the documented script, weapon, prop and sound interfaces plus private tactical planner, loadout, ammunition, line of sight, targeting and projection fields and methods. A game update can change those interfaces. Weapon names and ammo descriptions match build 0bd3b852. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
+This uses the documented script, weapon, prop and sound interfaces plus private squad job timing, tactical planner, loadout, ammunition, line of sight, targeting and projection fields and methods. A game update can change those interfaces. Weapon names and ammo descriptions match build e231ebc4. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
 
 There are no custom campaign fields or seed changes. The temporary lock and radio exchange reset on site changes and loads. Re-equip a conventional weapon before removing the mod. Use a separate save for testing. No live save round trip or multiplayer run has been verified.
 
-Tested in memory with the installed desktop scanner, mod loader, native infantry, vehicles, navigation, planner, aircraft and orbital simulation. Test graphics, audio output and damage receivers were stand-ins. The live tactical HUD, audio mix and weapon appearance still need an in-game check.
+Tested in an isolated single-player campaign on e231ebc4 with staged targets. The refitted Shrike called twin 30 mm nose cannons and reported 29 rounds. The stock Shrike called its chin rotary gun. An Autonomous Recon stopped hauling when the laser came on and resumed work when it went out. The orbital test also released the observer at muzzle exit. Separate automated checks covered player orders, cancellations, job settings and site resets.

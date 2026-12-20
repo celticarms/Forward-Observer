@@ -16,8 +16,10 @@ I’m casting **Watchdog**, the **strike pilot** and **ship fire control** for t
 
 1. Subscribe on Steam or extract the release ZIP into the folder opened by **Mods → Open mods folder**. Use one installation method. A manual copy takes priority over Steam.
 2. Enable **Forward Observer**, allow **Run code**, then select **Reload mods**.
-3. Build the Armoury and equip a Recon with the **LD-1** for 25 credits. It replaces the primary rifle.
+3. Build the Armoury and equip a Recon with the **LD-1** for 25 ship supply. It replaces the primary rifle.
 4. Stop within 150 m of a visible target and select **Free fire**. A red ring shows the three-second lock.
+
+You can leave the Recon on **Autonomous**. Watchdog pauses jobs while the laser is on and returns to work when it switches off. Soldiers carrying cargo or another soldier wait until their hands are free.
 
 **Automatic requests spend normal support resources.** Select **Hold fire** to stop new calls. Shots already fired cannot be recalled.
 
@@ -25,10 +27,12 @@ I’m casting **Watchdog**, the **strike pilot** and **ship fire control** for t
 
 Three synthetic Watchdog voices rotate between requests. The pilot or ship confirms the grid, elevation and weapon. Pilots report rounds fired across all passes when leaving the target. With an LD-1 Recon present, manual planner orders also receive short crew reports.
 
+A refitted Shrike calls its twin 30 mm nose cannons. A stock Shrike calls its chin rotary gun. The round count covers the whole strike.
+
 The package includes the voices for offline play. Hear a [gun run](examples/Air-radio-0.1.4.wav) or an [orbital mission](examples/Orbital-radio-0.1.4.wav).
 
 ## Compatibility
 
-Single-player prototype for Dropnauts build `0bd3b852`. Keep a separate save. The mod uses internal planner and ammunition data that may change with game updates. Checked with the installed game's loader and simulation in memory. Live gameplay remains unverified.
+Forward Observer **0.1.5** was tested in a single-player campaign on Dropnauts build `e231ebc4`. Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
 
 See the [player guide](local.forwardobserver/README.md) for target rules, cancellation, voice credits and compatibility. [Report an issue](https://github.com/celticarms/Forward-Observer/issues) with the game build, mod version and what happened.

@@ -1,4 +1,4 @@
-// Native strike and fire-mission fields verified on 0bd3b852. The game
+// Native strike and fire-mission fields verified on 0bd3b852 and e231ebc4. The game
 // defines no AP/HE selector for aircraft guns. Never infer one from damage.
 const guns = {
   Twin: 'Twin nose heavy machine guns', Cannon40: '40 mm heavy machine cannon',
@@ -60,7 +60,9 @@ export function shipReport(kind, fired) {
 }
 
 export function fittedGun(g, s) {
-  const fit = g.campaign.ship.craft?.fleet?.[s.craft]?.loadout
+  // e231ebc4 keeps the refit on each aircraft. A stock tail can fly alongside
+  // a refitted one. Older builds store a single loadout per craft type.
+  const fit = s.tail?.loadout ?? g.campaign.ship.craft?.fleet?.[s.craft]?.loadout
   if (s.AC?.heavy || s.AC?.gun?.heavy === 'cannon') return 'Cannon40'
   if (s.AC?.gun?.heavy === 'hmg') return 'Twin'
   if (s.craft === 'gunship' && fit?.weapons === 'cannons') return 'Twin30'
@@ -126,6 +128,7 @@ export function trackAircraft(g, s) {
   }
   function spent() {
     const result = []
+    // Gunships expose one counter for the whole run, including the 30 mm refit.
     if (s.rounds > 0) result.push(pilotReport(gun, s.rounds))
     if (rockets > 0) result.push(pilotReport(pod, rockets, 'Rocket'))
     if (bombs > 0) result.push(pilotReport('BombBay', bombs, 'Bomb'))

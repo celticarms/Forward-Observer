@@ -1,9 +1,9 @@
 {
   "id": "local.forwardobserver",
   "name": "Forward Observer",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "author": "celticarms",
   "preview": "preview.jpg",
-  "description": "Give a Recon the LD-1 laser designator to call in air and orbital support. Watchdog sends a rough grid and a digital nine-line. Pilots and ship crews confirm the mission and report their weapons, ammunition and rounds fired. Includes three synthetic observer voices.\n\nEnable the mod, allow Run code and select Reload mods. Equip the LD-1 at the Armoury for 25 credits. Stand still on Free fire for a three-second lock with clear sight out to 150 m. Aircraft strafe groups of infantry and the ship targets vehicles. Automatic requests spend normal support resources. Select Hold fire to stop new requests.\n\nSingle-player prototype for Dropnauts build 0bd3b852. Uses internal planner methods. Keep a separate save. Tested in simulation, awaiting live gameplay feedback.",
+  "description": "Give a Recon the LD-1 laser designator to call in air and orbital support. Watchdog sends a rough grid and a digital nine-line. Pilots and ship crews confirm the mission and report their weapons, ammunition and rounds fired. Includes three synthetic observer voices.\n\nEnable the mod, allow Run code and select Reload mods. Equip the LD-1 at the Armoury for 25 ship supply. Stand still on Free fire for a three-second lock with clear sight out to 150 m. Watchdog pauses autonomous jobs while marking a target. Aircraft strafe groups of infantry and the ship targets vehicles. Automatic requests spend normal support resources. Select Hold fire to stop new requests.\n\nSingle-player prototype for Dropnauts build e231ebc4. Uses internal planner and squad methods. Keep a separate save.",
   "script": "main.js"
 }

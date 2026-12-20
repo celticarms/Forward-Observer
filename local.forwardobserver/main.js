@@ -13,7 +13,28 @@ const onMap = u => u?.pos && Number.isFinite(u.pos.x) && Number.isFinite(u.pos.z
 function canObserve(u, key) {
   return onMap(u) && u.side === 'friendly' && u.role === 'recon' &&
     u.weaponKey === key && !u.sidearm && u.roe === 'free' &&
-    u.alive && !u.downed && !u.indoors && !u.mounted && !u.carriedBy && !u.inCraft
+    u.alive && !u.downed && !u.indoors && !u.mounted && !u.carriedBy && !u.inCraft &&
+    !u.carrying && !u.crate && !u._haul && !u.order?.carry
+}
+
+// Private squad scheduler fields in e231ebc4. Delay only this observer's next
+// job check. Never change mode, schedules, player orders or combat responses.
+const jobs = new Set(['build', 'explore', 'mine', 'repair', 'salvage', 'gather',
+  'scavenge', 'lootBody', 'medTreat', 'staff', 'escort'])
+function holdJobs(lock, now) {
+  const { u } = lock
+  const order = u.order
+  // Placement, buddy assignments and resumed work can bypass the normal timer.
+  if (order && jobs.has(order.type) &&
+      (order === u._jobOrder || order.auto === true || order.selfLoot)) {
+    u.order = u.path = null
+    u._job = u._jobOrder = null
+    u._resume = null
+  }
+  // A short delay also expires if the engine disables the mod unexpectedly.
+  if (lock.jobUntil == null || u._jobT !== lock.jobUntil) lock.previousJobT = u._jobT
+  lock.jobUntil = Math.max(lock.previousJobT || 0, now + .5)
+  u._jobT = lock.jobUntil
 }
 
 function visible(g, u, t) {
@@ -74,7 +95,7 @@ function choose(g, cas, u, contacts) {
   }
 }
 
-// Private in 0bd3b852. Use the same short-lived plan swap as the game's
+// Private in e231ebc4. Use the same short-lived plan swap as the game's
 // casSend handler. Never edit the player's draft or leave a delayed request.
 function dispatch(g, cas, plan) {
   const draft = cas.P
@@ -141,8 +162,15 @@ export default async function setup(api) {
   api.patchTable({ table: 'GUNS', add: { [key]: { cost: 25, roles: ['recon'] } } })
 
   let site, lock, last, next
+  function release() {
+    if (lock && lock.jobUntil != null && lock.u._jobT === lock.jobUntil) {
+      lock.u._jobT = lock.previousJobT
+    }
+    lock = null
+  }
   function reset() {
-    site = lock = null
+    release()
+    site = null
     last = next = -Infinity
     radio.reset()
   }
@@ -154,7 +182,7 @@ export default async function setup(api) {
       radio.cancelled(why)
       next = Math.max(next, g.time + 10)
     }
-    lock = null
+    release()
   }
 
   function update(g) {
@@ -173,6 +201,7 @@ export default async function setup(api) {
     const listening = g.squad.some(u => onMap(u) && u.alive && !u.downed &&
       u.side === 'friendly' && u.role === 'recon' && u.weaponKey === key)
     radio.update(g, cas.queue, listening)
+    if (lock && canObserve(lock.u, key) && (!lock.row || guiding(lock.row))) holdJobs(lock, g.time)
     if (g.time - last < .2) return
     last = g.time
     if (!lock && (g.time < next || !g.active || !radio.ready() || !g.squad.some(u => canObserve(u, key)))) return
@@ -180,7 +209,7 @@ export default async function setup(api) {
     const targets = [...new Set([...(g.hostileTargets || g.enemies || []), ...(g.vehicles || [])])]
     if (lock) {
       const { u, t, plan, anchor, row } = lock
-      if (row && !guiding(row)) { lock = null; return }
+      if (row && !guiding(row)) return release()
       const valid = g.squad.includes(u) && canObserve(u, key) && distance(anchor, u.pos) <= .5 &&
         targets.includes(t) && visible(g, u, t)
       // During an actual pass the aircraft is committed to its current line.
@@ -205,7 +234,10 @@ export default async function setup(api) {
         if (!canObserve(u, key)) continue
         const contacts = targets.filter(t => visible(g, u, t))
         lock = choose(g, cas, u, contacts)
-        if (lock) break
+        if (lock) {
+          holdJobs(lock, g.time)
+          break
+        }
       }
       return
     }
@@ -214,9 +246,9 @@ export default async function setup(api) {
     if (plan.weapon === 'gun') {
       const nearby = targets.filter(t => !t.isVehicle && t.pos && distance(t.pos, plan.target) <= GROUP_RADIUS && visible(g, u, t))
       const ready = staffedWing(g)
-      if (nearby.length < 3 || !ready.length) { lock = null; return }
+      if (nearby.length < 3 || !ready.length) return release()
       const craft = ready.find(t => cas.pickTail(g.campaign, { ...plan, tail: t.id }) === t)
-      if (!craft) { lock = null; return }
+      if (!craft) return release()
       plan.tail = craft.id
       // Use transit time for the air brief. The pilot's call sign comes from the selected tail.
       radio.start(lock, craft.name || craft.kind)
@@ -232,7 +264,7 @@ export default async function setup(api) {
       if (cas.etaGuess(g, plan) == null) {
         radio.cancelled('Main gun unavailable.', true)
         next = g.time + 10
-        lock = null
+        release()
         return
       }
       if (!radio.ready()) return
@@ -242,7 +274,7 @@ export default async function setup(api) {
     if (lock.row) radio.sent(g)
     else {
       radio.cancelled('Request refused.', true)
-      lock = null
+      release()
     }
   }
 
