@@ -1,10 +1,16 @@
 # Forward Observer
 
+**By [celticarms](https://github.com/celticarms)**
+
 <img src="local.forwardobserver/preview.jpg" align="right" width="250" alt="A Recon marks a target with a laser designator">
 
 Give a Recon the LD-1 laser designator in **Dropnauts**. Watchdog can call a strafing run on clustered infantry or request an orbital main-gun shot on a vehicle. The crew reads back the mark and reports its weapons and ammunition over the radio.
 
 **[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859728260)** · **[Download the latest release](https://github.com/celticarms/Forward-Observer/releases/latest)** · **[Listen to the crew](examples/Armament-0.1.4.wav)**
+
+## Voice actors wanted
+
+I’m casting **Watchdog**, the **strike pilot** and **ship fire control** for the next set of radio recordings. [See the sample lines and reply to the casting call](https://github.com/celticarms/Forward-Observer/issues/1) with the role you’d like to try and your preferred credit name. A short, unfiltered voice sample is welcome.
 
 ## Start a mission
 
