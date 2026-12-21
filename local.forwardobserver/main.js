@@ -17,7 +17,7 @@ function canObserve(u, key) {
     !u.carrying && !u.crate && !u._haul && !u.order?.carry
 }
 
-// Private squad scheduler fields in 6e445fc1. Delay only this observer's next
+// Private squad scheduler fields in 0f1964a3. Delay only this observer's next
 // job check. Never change mode, schedules, player orders or combat responses.
 const jobs = new Set(['build', 'explore', 'mine', 'repair', 'salvage', 'gather',
   'scavenge', 'lootBody', 'medTreat', 'staff', 'escort'])
@@ -61,12 +61,45 @@ function clear(g, cas, plan) {
   return true
 }
 
-// The native picker can replace a downed pilot just by listing ready
-// aircraft. Don't poll it while scanning or ask it to fill a vacant seat.
-function staffedWing(g) {
-  const craft = g.campaign.ship.craft
-  return craft?.wing?.filter(t => t.status === 'ready' && t.hp > 0 &&
-    craft.pilots?.some(p => p.id === t.pilot && p.status === 'ready')) || []
+// A strafe uses the fitted fuel cost. Aircraft based on this planet can fly
+// from local stores even when the ship is empty or out of range.
+function hasFlightSupply(g, tail, flightDeck) {
+  const { ship } = g.campaign
+  const craft = globalThis.__sys.get('craft')
+  if (craft?.game !== g || typeof craft.fuel !== 'function') return false
+  const fuel = craft.fuel(tail)
+  const cost = Math.max(1, Math.round(fuel) - (flightDeck && !tail.base ? 1 : 0))
+  if (!tail.base) return ship.supply >= cost
+  if (tail.base === g.site.id) return g.fob.supply >= cost
+  const base = g.planet?.sites?.find(s => s.id === tail.base)
+  if (!base) return true // Leave unlisted base stocks to the planner.
+  return (base.outpost && ['outpost', 'route'].includes(base.mode)
+    ? base.outpost.stock : base.state?.supply) >= cost
+}
+
+// The native picker can recruit a replacement just by listing aircraft.
+// Give it a view containing only crewed tails. It still evaluates the fitted
+// hull, weapon, range and airbase rules, in the player's wing order.
+function gunAircraft(g, cas, plan) {
+  const { campaign, site } = g
+  const { ship } = campaign
+  const { craft } = ship
+  if (!craft?.wing?.length || !craft.pilots?.length) return
+  const orbit = site.orbitSite?.kind
+  if (site.type === 'cave' || orbit === 'asteroid') return
+  if (!g.ddColony?.live && (site.protected || site.type === 'dodecaColony' || orbit === 'dodeca')) return
+  const deck = Object.values(ship.hub?.slots || {}).some(s => s?.type === 'flightDeck' && s.state === 'built')
+  const wing = craft.wing.filter(t => {
+    if (t.status !== 'ready' || !t.pilot || !(t.hp > 0)) return false
+    const pilot = craft.pilots.find(p => p.id === t.pilot)
+    if (pilot?.status !== 'ready') return false
+    const soldier = pilot.from === 'squad' && g.squad.find(u => u.id === pilot.uid)
+    return !soldier || (soldier.extracted && !soldier.dead && !g.medbay?.includes(soldier))
+  })
+  if (!wing.length) return
+  const view = { ...campaign, ship: { ...ship, craft: { ...craft, wing } } }
+  const tail = wing.find(t => cas.pickTail(view, { ...plan, tail: t.id }) === t && hasFlightSupply(g, t, deck))
+  if (tail && !cas.band?.({ ...plan, tail: tail.id })?.grounded) return tail
 }
 
 function choose(g, cas, u, contacts) {
@@ -77,7 +110,7 @@ function choose(g, cas, u, contacts) {
       tail: null, target: null, artyGroup: false, msg: '' }
     if (weapon === 'cannon') {
       if (!vehicles.length || cas.etaGuess(g, plan) == null) continue
-    } else if (troops.length < 3 || !staffedWing(g).length) continue
+    } else if (troops.length < 3) continue
     for (const t of weapon === 'cannon' ? vehicles : troops) {
       if (weapon === 'gun') {
         let count = 0
@@ -90,12 +123,14 @@ function choose(g, cas, u, contacts) {
       // Fly across the observer's field of view, avoiding a run along the sight line.
       const cross = Math.atan2(t.pos.x - u.pos.x, t.pos.z - u.pos.z) + Math.PI / 2
       plan.heading = Math.round(cross / (Math.PI / 4)) * Math.PI / 4
-      if (clear(g, cas, plan)) return { u, t, plan, anchor: point(u.pos), since: g.time }
+      if (!clear(g, cas, plan)) continue
+      if (weapon === 'gun' && !gunAircraft(g, cas, plan)) return
+      return { u, t, plan, anchor: point(u.pos), since: g.time }
     }
   }
 }
 
-// Private in 6e445fc1. Use the same short-lived plan swap as the game's
+// Private in 0f1964a3. Use the same short-lived plan swap as the game's
 // casSend handler. Never edit the player's draft or leave a delayed request.
 function dispatch(g, cas, plan) {
   const draft = cas.P
@@ -251,9 +286,8 @@ export default async function setup(api) {
     const { plan, u } = lock
     if (plan.weapon === 'gun') {
       const nearby = targets.filter(t => !t.isVehicle && t.pos && distance(t.pos, plan.target) <= GROUP_RADIUS && visible(g, u, t))
-      const ready = staffedWing(g)
-      if (nearby.length < 3 || !ready.length) return release()
-      const craft = ready.find(t => cas.pickTail(g.campaign, { ...plan, tail: t.id }) === t)
+      if (nearby.length < 3) return release()
+      const craft = gunAircraft(g, cas, plan)
       if (!craft) return release()
       plan.tail = craft.id
       // Use transit time for the air brief. The pilot's call sign comes from the selected tail.

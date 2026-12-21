@@ -1,4 +1,4 @@
-// Native strike and fire-mission fields checked through 6e445fc1. The game
+// Native strike and fire-mission fields checked through 0f1964a3. The game
 // defines no AP/HE selector for aircraft guns. Never infer one from damage.
 const guns = {
   Twin: 'Twin nose heavy machine guns', Cannon40: '40 mm heavy machine cannon',

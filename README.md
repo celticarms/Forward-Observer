@@ -19,7 +19,7 @@ I’m casting **Watchdog**, the **strike pilot** and **ship fire control** for t
 3. Build the Armoury and equip a Recon with the **LD-1** for 25 ship supply. It replaces the primary rifle.
 4. Stop within 150 m of a visible target and select **Free fire**. A red ring shows the three-second lock.
 
-You can leave the Recon on **Autonomous**. Watchdog pauses jobs while the laser is on and returns to work when it switches off. Soldiers carrying cargo or another soldier wait until their hands are free.
+You can leave the Recon on **Autonomous**. Before pausing work for a gun run, Watchdog checks for an aircraft with an available pilot, enough fuel and the range to reach the target. If the first pilot is unavailable, Watchdog checks the next aircraft. Work resumes when the laser switches off. Soldiers carrying cargo or another soldier wait until their hands are free.
 
 **Automatic requests spend normal support resources.** Select **Hold fire** to stop new calls. Shots already fired cannot be recalled.
 
@@ -43,6 +43,6 @@ The package includes the voices for offline play. Hear a [gun run](examples/Air-
 
 ## Compatibility
 
-Forward Observer **0.1.7** was tested in a single-player campaign on Dropnauts build `6e445fc1` (Steam 27554675). Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
+Forward Observer **0.1.8** supports Dropnauts build `0f1964a3` (Steam 27560714). The observer and LD-1 registered in a single-player Steam campaign. Automated checks covered strikes, job handling and loading 0.1.6 and 0.1.7 saves. Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
 
 See the [player guide](local.forwardobserver/README.md) for target rules, cancellation, voice credits and compatibility. [Report an issue](https://github.com/celticarms/Forward-Observer/issues) with the game build, mod version and what happened.

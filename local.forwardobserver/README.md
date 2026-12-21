@@ -1,12 +1,14 @@
-# Forward Observer 0.1.7
+# Forward Observer 0.1.8
 
-By **celticarms** for Dropnauts 0.1.0, build `6e445fc1` (Steam 27554675). Single player.
+By **celticarms** for Dropnauts 0.1.0, build `0f1964a3` (Steam 27560714). Single player.
 
-## Updating from 0.1.6
+## Updating from 0.1.7
 
 Keep the same mod folder and allow **Run code** again when prompted. Then select **Reload mods** before loading your campaign. The LD-1 keeps its equipment ID. A local copy takes priority over a Workshop subscription.
 
-This update corrects manual dropship reports. A stock Kestrel or Tiltrotor reports the single door light machine gun. A Kestrel with rocket pods keeps that gun. The door guns and combined guns-and-rockets kits report paired guns. The pilot reports the rounds fired by the active aircraft, including a spare Kestrel.
+Watchdog checks for a crewed aircraft that can fly a gun run before interrupting work, then checks again after the three-second lock. A bomber alone, a damaged or grounded wing, an ash storm or a site that prohibits air support no longer triggers repeated attempts. If a pilot is deployed, dead or in the medbay, Watchdog checks the next aircraft.
+
+The observer checks fuel against ship or base supplies and accounts for a built flight deck. A stocked local airbase can still provide support when the ship is out of range. The game’s planner makes the final decision at launch.
 
 ## Getting started
 
@@ -61,8 +63,8 @@ The manifest lists the required weapon and aircraft tables, script methods and g
 
 There are no custom campaign fields or seed changes. The temporary lock and radio exchange reset on site changes and loads. Re-equip a conventional weapon before removing the mod. Use a separate save for testing.
 
-The 0.1.7 integration checks use the installed game code from Steam build 27554675. The game restored an isolated 0.1.6 Workshop save in memory, encoded it again and restored it a second time. The same Recon retained the LD-1 and the campaign seed stayed unchanged. Multiplayer has not been playtested.
+The 0.1.8 integration checks use the installed game code from Steam build 27560714. The game restored isolated 0.1.6 and 0.1.7 saves in memory, encoded each again and restored it a second time. The same Recon retained the LD-1 and each campaign seed stayed unchanged. Cancelling a strike preserved the game’s 90-second position order. Multiplayer has not been playtested.
 
-Live single-player checks on `6e445fc1` used stationary targets with one hit point and normal game damage for automatic strikes. A Shrike downed the mark and killed a nearby soldier without triggering a false confirmation. A second run killed the mark. Watchdog confirmed that kill and the orbital tank kill once each, stayed in place during guidance and returned to work after release.
+Earlier live single-player checks on 0.1.7 and game build `6e445fc1` used stationary targets with one hit point and normal game damage for automatic strikes. A Shrike downed the mark and killed a nearby soldier without triggering a false confirmation. A second run killed the mark. Watchdog confirmed that kill and the orbital tank kill once each, stayed in place during guidance and returned to work after release.
 
 Two manual Kestrel runs on Hold fire matched the game's shot counter. The stock aircraft reported 24 rounds from the door LMG. After a refit, the same aircraft reported 25 rounds from the paired door guns.
