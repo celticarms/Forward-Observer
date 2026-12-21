@@ -1,6 +1,12 @@
-# Forward Observer 0.1.6
+# Forward Observer 0.1.7
 
-Single-player prototype for Dropnauts build e231ebc4.
+By **celticarms** for Dropnauts 0.1.0, build `6e445fc1` (Steam 27554675). Single player.
+
+## Updating from 0.1.6
+
+Keep the same mod folder and allow **Run code** again when prompted. Then select **Reload mods** before loading your campaign. The LD-1 keeps its equipment ID. A local copy takes priority over a Workshop subscription.
+
+This update corrects manual dropship reports. A stock Kestrel or Tiltrotor reports the single door light machine gun. A Kestrel with rocket pods keeps that gun. The door guns and combined guns-and-rockets kits report paired guns. The pilot reports the rounds fired by the active aircraft, including a spare Kestrel.
 
 ## Getting started
 
@@ -17,7 +23,7 @@ Leave the Recon on **Autonomous** if you want them to work between calls. As the
 | Hostile vehicle | One orbital main-gun round | 35 m |
 | Three or more hostile infantry within 12 m of a marked soldier | Gun strafing run by a ready crewed aircraft | 50 m |
 
-The observer checks vehicles first. A red line and ring show a three-second lock. The team shares one automatic request at a time and waits at least 60 simulation seconds between successful calls. The planner still checks supply, restrictions, available craft and orbital conditions. The observer leaves an open planner or an outstanding player request alone when acquiring a new target.
+The observer checks vehicles first. A red line and ring show a three-second lock. The team shares one automatic request at a time and waits at least 60 simulation seconds between successful calls. The planner still checks supply, restrictions, available craft and orbital conditions. When the game checks the wing for launch, it can assign replacement pilots to other ready aircraft and draw from the ship's crew. The observer leaves an open planner or an outstanding player request alone when acquiring a new target.
 
 The minimum distances are additional buffers around the mark. The observer also checks the planner's danger-close footprint. Moving the observer, losing sight, switching to Hold fire or detecting a friendly too close cancels the request while the observer can still stop it. Shells already fired and bullets already in flight cannot be recalled. The pilot follows the laser on approach and flies a fixed line during each pass. The ship tracks until it fires.
 
@@ -51,10 +57,12 @@ Manual ship reports count shells fired, including partial salvos, and combine gu
 
 ## Compatibility and testing
 
-This uses the documented script, weapon, prop and sound interfaces plus private strike and blast attribution, squad job timing, tactical planner, loadout, ammunition, line of sight, targeting and projection fields and methods. A game update can change those interfaces. Weapon names and ammo descriptions match build e231ebc4. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
+The manifest lists the required weapon and aircraft tables, script methods and game hooks. The mod also depends on internal strike and blast attribution, squad job timing, tactical planning, loadouts, ammunition, line of sight, targeting and projection. A game update can change those interfaces. Third-party weapons may receive generic or no callouts. Automation and manual reports are disabled for active co-op sessions and visiting players. The equipment is gameplay content, so co-op still requires matching mods and consent.
 
-There are no custom campaign fields or seed changes. The temporary lock and radio exchange reset on site changes and loads. Re-equip a conventional weapon before removing the mod. Use a separate save for testing. No live save round trip or multiplayer run has been verified.
+There are no custom campaign fields or seed changes. The temporary lock and radio exchange reset on site changes and loads. Re-equip a conventional weapon before removing the mod. Use a separate save for testing.
 
-In a live 0.1.6 single-player test on e231ebc4, a Shrike killed the marked infantryman and an orbital main-gun shell destroyed the marked tank. Watchdog confirmed each kill once. The test used stationary targets with one hit point and normal in-game damage. The draggable sheet uses the desktop tactical UI and browser storage, which may change with game updates.
+The 0.1.7 integration checks use the installed game code from Steam build 27554675. The game restored an isolated 0.1.6 Workshop save in memory, encoded it again and restored it a second time. The same Recon retained the LD-1 and the campaign seed stayed unchanged. Multiplayer has not been playtested.
 
-Earlier live checks covered the Shrike’s stock and refitted guns, automatic job suspension during guidance and job resumption after release. Separate automated checks cover player orders, cancellations, job settings and site resets.
+Live single-player checks on `6e445fc1` used stationary targets with one hit point and normal game damage for automatic strikes. A Shrike downed the mark and killed a nearby soldier without triggering a false confirmation. A second run killed the mark. Watchdog confirmed that kill and the orbital tank kill once each, stayed in place during guidance and returned to work after release.
+
+Two manual Kestrel runs on Hold fire matched the game's shot counter. The stock aircraft reported 24 rounds from the door LMG. After a refit, the same aircraft reported 25 rounds from the paired door guns.

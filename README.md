@@ -35,12 +35,14 @@ Forward Observer silences the four stock Bulwark fire-mission lines, including d
 
 Three synthetic Watchdog voices rotate between requests. The pilot or ship confirms the grid, elevation and weapon. Pilots report rounds fired across all passes when leaving the target. With an LD-1 Recon present, manual planner orders also receive short crew reports.
 
+A stock Kestrel or Tiltrotor reports its single door light machine gun. The Kestrel keeps that gun with rocket pods. A paired door-gun refit changes the callout to “Door guns.” The crew reports only the rounds fired on that mission.
+
 A refitted Shrike calls its twin 30 mm nose cannons. A stock Shrike calls its chin rotary gun. The round count covers the whole strike.
 
 The package includes the voices for offline play. Hear a [gun run](examples/Air-radio-0.1.4.wav) or an [orbital mission](examples/Orbital-radio-0.1.4.wav).
 
 ## Compatibility
 
-Forward Observer **0.1.6** was tested in a single-player campaign on Dropnauts build `e231ebc4`. Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
+Forward Observer **0.1.7** was tested in a single-player campaign on Dropnauts build `6e445fc1` (Steam 27554675). Keep a separate save. The mod uses internal squad, planner and ammunition data that can change with game updates. After updating, allow **Run code** again if prompted and select **Reload mods**.
 
 See the [player guide](local.forwardobserver/README.md) for target rules, cancellation, voice credits and compatibility. [Report an issue](https://github.com/celticarms/Forward-Observer/issues) with the game build, mod version and what happened.

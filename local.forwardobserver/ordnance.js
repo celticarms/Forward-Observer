@@ -1,4 +1,4 @@
-// Native strike and fire-mission fields verified on 0bd3b852 and e231ebc4. The game
+// Native strike and fire-mission fields checked through 6e445fc1. The game
 // defines no AP/HE selector for aircraft guns. Never infer one from damage.
 const guns = {
   Twin: 'Twin nose heavy machine guns', Cannon40: '40 mm heavy machine cannon',
@@ -60,7 +60,7 @@ export function shipReport(kind, fired) {
 }
 
 export function fittedGun(g, s) {
-  // e231ebc4 keeps the refit on each aircraft. A stock tail can fly alongside
+  // The current game keeps the refit on each aircraft. A stock tail can fly alongside
   // a refitted one. Older builds store a single loadout per craft type.
   const fit = s.tail?.loadout ?? g.campaign.ship.craft?.fleet?.[s.craft]?.loadout
   if (s.AC?.heavy || s.AC?.gun?.heavy === 'cannon') return 'Cannon40'
@@ -140,7 +140,7 @@ export function trackAircraft(g, s) {
 
 // Passive reports for player orders. Never call the planner or read cas.P.
 // A grouped artillery command creates one fire mission per participating gun.
-export function manualReports(announce) {
+export function manualReports(announce, craftDefs) {
   const flights = new Map()
   const done = new WeakSet()
   return function update(g, rows, own, enabled) {
@@ -165,8 +165,11 @@ export function manualReports(announce) {
           const craft = globalThis.__sys?.get?.('craft')
           const fleet = g.campaign.ship.craft
           const kind = fleet?.acting || fleet?.primary || 'kestrel'
-          const fit = fleet?.fleet?.[kind]?.loadout
-          const light = fit?.weapons === 'doorLmg' || kind === 'tiltrotor'
+          const kit = fleet?.fleet?.[kind]?.loadout?.weapons
+          // The built-in starboard LMG remains with rockets or no kit. A
+          // paired door-gun kit replaces it, including on a spare Kestrel.
+          const pintle = craftDefs?.[kind]?.builtin?.includes('pintleMg')
+          const light = kit === 'doorLmg' || (pintle && kit !== 'doorGuns' && kit !== 'full')
           flights.set(row, { craft, initial: craft?.doorShots || 0, light, rockets: 0, timer: 0 })
         }
       }

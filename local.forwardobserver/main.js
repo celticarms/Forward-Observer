@@ -17,7 +17,7 @@ function canObserve(u, key) {
     !u.carrying && !u.crate && !u._haul && !u.order?.carry
 }
 
-// Private squad scheduler fields in e231ebc4. Delay only this observer's next
+// Private squad scheduler fields in 6e445fc1. Delay only this observer's next
 // job check. Never change mode, schedules, player orders or combat responses.
 const jobs = new Set(['build', 'explore', 'mine', 'repair', 'salvage', 'gather',
   'scavenge', 'lootBody', 'medTreat', 'staff', 'escort'])
@@ -95,7 +95,7 @@ function choose(g, cas, u, contacts) {
   }
 }
 
-// Private in e231ebc4. Use the same short-lived plan swap as the game's
+// Private in 6e445fc1. Use the same short-lived plan swap as the game's
 // casSend handler. Never edit the player's draft or leave a delayed request.
 function dispatch(g, cas, plan) {
   const draft = cas.P

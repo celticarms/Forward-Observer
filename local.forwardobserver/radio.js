@@ -94,6 +94,7 @@ export function performanceFor(bank, prefix) {
 export async function makeRadio(api) {
   const bank = await (await fetch(api.url + 'sfx/voice/observer/manifest.json')).json()
   const delivery = performanceFor(bank, api.id + ':')
+  const craftDefs = api.getTable('CRAFT')
   const sheet = makeSheet()
   const queue = []
   const pending = []
@@ -102,7 +103,7 @@ export async function makeRadio(api) {
     sheet.hide()
     mission = null
     pending.length = 0
-    manual = manualReports((asset, report) => pending.push({ asset, report }))
+    manual = manualReports((asset, report) => pending.push({ asset, report }), craftDefs)
     queue.length = 0
     busyUntil = 0
   }
@@ -186,7 +187,7 @@ export async function makeRadio(api) {
       if (from && from === strike?.shooter) lock.destroyed = true
       return
     }
-    // In e231ebc4 a vehicle killed by blast damage may pass a null attacker.
+    // A vehicle killed by blast damage may pass a null attacker.
     // The engine records the blast source before applying either damage pulse.
     if (!impact || impact.time !== g.time) return
     const blast = g.lastBlast
