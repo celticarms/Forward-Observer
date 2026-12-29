@@ -3,13 +3,26 @@
 const key = 'local.forwardobserver:sheet'
 const clamp = (x, min, max) => Math.min(max, Math.max(min, x))
 
-export function layoutSheet(w, h, height, pos) {
+export function layoutSheet(w, h, height, pos, overlay) {
   const scale = Math.min(1, w / 380, h / 380)
   const left = 8 * scale, top = 52 * scale
   const right = w - 348 * scale, bottom = h - (height + 8) * scale
+  const width = 340 * scale, size = height * scale
+  let x = pos ? w * pos.x : right - (w >= 940 ? 264 : 10) * scale
+  let y = pos ? h * pos.y : (h - size) * .37
+  // The tactical intel panel can occupy the same space as the default sheet.
+  // Dragged positions always win. An absent or hidden panel costs no space.
+  if (!pos && overlay && x < overlay.right && x + width > overlay.left &&
+      y < overlay.bottom && y + size > overlay.top) {
+    const beside = overlay.left - width - 10
+    if (beside >= 256) x = beside
+    else if (overlay.bottom + 10 <= bottom) y = overlay.bottom + 10
+    else if (overlay.top - size - 10 >= top) y = overlay.top - size - 10
+    else if (beside >= left) x = beside
+  }
   return {
-    x: Math.round(clamp(pos ? w * pos.x : right - (w >= 940 ? 264 : 10) * scale, left, right)),
-    y: Math.round(clamp(pos ? h * pos.y : (h - height * scale) * .37, top, bottom)),
+    x: Math.round(clamp(x, left, right)),
+    y: Math.round(clamp(y, top, bottom)),
     scale
   }
 }
@@ -32,7 +45,12 @@ export function makeSheet() {
     // Dropnauts applies the player's UI zoom to #ui independently of DPR.
     // Pointer events and screen bounds are in unzoomed client coordinates.
     const zoom = panel.currentCSSZoom || 1
-    const { x, y, scale } = layoutSheet(innerWidth / zoom, innerHeight / zoom, height, pos)
+    const intel = !pos && document.querySelector?.('#ui > #cv-overlay.is-on')
+    const r = intel && intel.getBoundingClientRect()
+    const bounds = r?.width && r.height ? {
+      left: r.left / zoom, right: r.right / zoom, top: r.top / zoom, bottom: r.bottom / zoom
+    } : null
+    const { x, y, scale } = layoutSheet(innerWidth / zoom, innerHeight / zoom, height, pos, bounds)
     panel.style.transform = `translate(${x}px, ${y}px) scale(${scale})`
     return { x: x * zoom, y: y * zoom }
   }

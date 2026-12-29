@@ -1,6 +1,12 @@
-# Forward Observer 0.1.8
+# Forward Observer 0.1.9
 
-By **celticarms** for Dropnauts 0.1.0, build `0f1964a3` (Steam 27560714). Single player.
+By **celticarms** for Dropnauts 0.1.0, build `9efecc7e` (Steam 27744807). Single player.
+
+## Updating from 0.1.8
+
+Allow **Run code** again if prompted and select **Reload mods**. The LD-1 keeps its equipment ID. The default call sheet now moves around the tactical intel panel when space allows. Dragging the header overrides automatic placement. Double-click the header to restore it.
+
+The intel panel selector is an internal UI detail. If the game changes it, the sheet retains its normal position and drag controls. The voice crew still reports actual rounds fired, including the larger battery and grouped artillery salvos in this build.
 
 ## Updating from 0.1.7
 
