@@ -51,16 +51,20 @@ export function makeSheet() {
       left: r.left / zoom, right: r.right / zoom, top: r.top / zoom, bottom: r.bottom / zoom
     } : null
     const { x, y, scale } = layoutSheet(innerWidth / zoom, innerHeight / zoom, height, pos, bounds)
-    panel.style.transform = `translate(${x}px, ${y}px) scale(${scale})`
+    const transform = `translate(${x}px, ${y}px) scale(${scale})`
+    if (panel.style.transform !== transform) panel.style.transform = transform
     return { x: x * zoom, y: y * zoom }
   }
 
-  function attach(host) {
+  function attach(host, size) {
     panel = document.createElement('canvas')
     panel.id = 'local.forwardobserver-sheet'
     Object.assign(panel.style, {
       position: 'fixed', top: '0', left: '0', transformOrigin: 'top left',
-      width: '340px', pointerEvents: 'auto', touchAction: 'none',
+      // Give the HUD a single, final box on insertion. Canvas backing store
+      // changes and drag transforms must not resize the surrounding HUD.
+      width: '340px', height: size + 'px', contain: 'strict',
+      pointerEvents: 'auto', touchAction: 'none',
       zIndex: 'var(--z-hud-float, 20)', userSelect: 'none'
     })
     const header = e => {
@@ -132,9 +136,10 @@ export function makeSheet() {
       return ctx
     }
     lastDraw = performance.now()
-    if (!panel) attach(host)
+    if (!panel) attach(host, size)
     const ratio = (window.devicePixelRatio || 1) * (panel.currentCSSZoom || 1)
-    if (height !== size || panel.width !== Math.round(340 * ratio)) {
+    if (height !== size || panel.width !== Math.round(340 * ratio) ||
+        panel.height !== Math.round(size * ratio)) {
       height = size
       panel.width = Math.round(340 * ratio)
       panel.height = Math.round(size * ratio)

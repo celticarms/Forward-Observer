@@ -1,6 +1,10 @@
-# Forward Observer 0.1.9
+# Forward Observer 0.1.10
 
-By **celticarms** for Dropnauts 0.1.0, build `9efecc7e` (Steam 27744807). Single player.
+By **celticarms** for Dropnauts 0.1.0, build `d04f608e` (Steam 27749666). Single player.
+
+## 0.1.10
+
+The movable call for fire sheet now enters the HUD at its final size and isolates layout changes while dragging and resetting.
 
 ## Updating from 0.1.8
 
